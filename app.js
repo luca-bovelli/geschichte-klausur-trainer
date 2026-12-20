@@ -11,6 +11,7 @@
     const key = hashParams.get("key") || searchParams.get("key");
     if (api) {
       localStorage.setItem("klausur_api_base", api.replace(/\/+$/, ""));
+      localStorage.removeItem("klausur_api_manual");
     }
     if (key) {
       localStorage.setItem("klausur_api_key", key);
@@ -74,6 +75,7 @@
     searchInput: document.getElementById("searchInput"),
     onlyOpenBtn: document.getElementById("onlyOpenBtn"),
     hideChinaBtn: document.getElementById("hideChinaBtn"),
+    exerciseList: document.getElementById("exerciseList"),
     lanBadge: document.getElementById("lanBadge"),
     lanDot: document.getElementById("lanDot"),
     lanLabel: document.getElementById("lanLabel"),
@@ -948,6 +950,8 @@
       state.apiKey = els.connKeyInput.value.trim();
       localStorage.setItem("klausur_api_base", state.apiBase);
       localStorage.setItem("klausur_api_key", state.apiKey);
+      if (state.apiBase) localStorage.setItem("klausur_api_manual", "1");
+      else localStorage.removeItem("klausur_api_manual");
       els.connModal.classList.remove("open");
       loadAppData();
     });
@@ -1001,13 +1005,16 @@
   }
 
   async function loadAppData() {
-    // On GitHub Pages, if no apiBase is saved yet, try optional ./config.json (without secrets)
-    if (isRemotePages && !state.apiBase) {
+    // On GitHub Pages, always check ./config.json so a refreshed tunnel URL updates automatically
+    if (isRemotePages) {
       try {
-        const cfgResp = await fetch("./config.json", { cache: "no-store" });
+        const cfgResp = await fetch("./config.json?t=" + Date.now(), { cache: "no-store" });
         if (cfgResp.ok) {
           const cfg = await cfgResp.json();
-          if (cfg.apiBase) state.apiBase = cfg.apiBase.replace(/\/+$/, "");
+          if (cfg.apiBase && !localStorage.getItem("klausur_api_manual")) {
+            state.apiBase = cfg.apiBase.replace(/\/+$/, "");
+            localStorage.setItem("klausur_api_base", state.apiBase);
+          }
         }
       } catch (_) {}
     }
@@ -1035,9 +1042,8 @@
     } else {
       els.lanDot.style.background = "var(--crimson)";
       els.lanLabel.textContent = "Backend offline (Lernmodus)";
-      // Fallback to static exercises.json on GitHub Pages
       try {
-        const staticResp = await fetch("./exercises.json");
+        const staticResp = await fetch("./exercises.json?t=" + Date.now());
         if (staticResp.ok) {
           const arr = await staticResp.json();
           state.exercises = arr.map((e) => ({
@@ -1047,7 +1053,9 @@
             latestAttempt: null,
           }));
         }
-      } catch (_) {}
+      } catch (err) {
+        console.error("Failed loading exercises.json", err);
+      }
     }
 
     renderProgress();
