@@ -1,0 +1,1355 @@
+[
+  {
+    "id": "ex01",
+    "likelihood": 99,
+    "likelihood_reason": "Direkt als Arbeitsauftrag & Musterlösung im Kurs besprochen (Karikaturanalyse M11).",
+    "topic": "russland_putin",
+    "topic_label": "2.6 Russland unter Putin",
+    "type": "karikatur",
+    "type_label": "Karikaturanalyse",
+    "max_punkte": 20,
+    "estimated_min": 18,
+    "title": "Karikaturanalyse M11: „Sommernachmittagsfantasien im Hinterhof“ (2008)",
+    "prompt": "Analysieren und beurteilen Sie die Karikatur M11 von Götz Wiedenroth (22. August 2008) mithilfe der vier Schritte (Basisinformationen, Bildelemente, Gesamtinterpretation, Beurteilung). Gehen Sie in Ihrer Beurteilung besonders darauf ein, inwieweit die Darstellung Russlands Außen- und Innenpolitik treffend erfasst und an welchen Stellen sie historisch verkürzt.",
+    "media": [
+      "/static/media/karikatur_putin_hinterhof_m11.png"
+    ],
+    "media_caption": "M11: Götz Wiedenroth, „Sommernachmittagsfantasien im Hinterhof“, 22. August 2008 (S. 91/92).",
+    "source_title": "Hinweise zu den Namen auf den Knochenresten",
+    "source_text": "Anna Politkowskaja: russische Journalistin und Menschenrechtsaktivistin, 2006 ermordet. Alexander Litwinenko: ehemaliger russischer Geheimdienstoffizier und Putin-Kritiker, 2006 in London vergiftet.",
+    "teacher_hint": "Exakt das 4-Schritte-Schema aus Karikaturanalyse_M11.pdf. In Schritt 4 unbedingt BEIDE Seiten nennen: Bestätigung (Krim 2014, Ukraine 2022) UND Verkürzungen (Georgien griff 2008 zuerst an; Polen/Baltikum sind NATO-Mitglieder; russische Bedrohungswahrnehmung durch NATO-Osterweiterung fehlt).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 2,
+        "kriterium": "Basisinformationen vollständig benennen",
+        "details": "Titel, Zeichner (Götz Wiedenroth), Datum (22.08.2008, direkt nach dem Kaukasuskrieg), Quelle (wiedenroth-karikatur.de) und Thema (Russlands Großmachtstreben & Umgang mit Kritikern unter Putin)."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Zentrale Bildelemente beschreiben und entschlüsseln",
+        "details": "Entspannter Bär mit RUS-Militärmütze = russische Militärmacht; verängstigtes Huhn 'Georgien' in Klauen = Georgienkrieg 2008; vier Hühner (Ukraine, Baltikum, Polen, Belarus) + Gedankenblase mit gebratenen Hühnern = mögliche nächste Ziele / Einverleibung; Skelette (Politkowskaja, Litwinenko) = ermordete Regimekritiker."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Gesamtinterpretation & Verknüpfung Innen-/Außenpolitik",
+        "details": "Russland erscheint als rücksichtsloses Raubtier, das Nachbarstaaten im eigenen 'Hinterhof' als Beute betrachtet und gleichzeitig im Inneren Oppositionelle beseitigt."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Beurteilung — Treffende Aspekte & historische Bestätigung",
+        "details": "Das imperialistische Machtstreben gegenüber ehemaligen Sowjetrepubliken wurde rückblickend durch die Krim-Annexion 2014, den Donbass-Konflikt und den Angriffskrieg auf die Ukraine 2022 sowie weitere Morde/Repression (z.B. Nemzow 2015) eindrucksvoll bestätigt."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Beurteilung — Kritische Differenzierung / Verkürzungen",
+        "details": "Die Karikatur vereinfacht jedoch: (1) Im August 2008 startete Georgien zuerst die Offensive gegen Südossetien; (2) Polen und das Baltikum sind durch die NATO-Beistandspflicht geschützt und nicht schutzlos ausgeliefert; (3) die russische Perspektive bzw. das Bedrohungsgefühl durch die NATO-Osterweiterung wird komplett ausgeblendet."
+      }
+    ]
+  },
+  {
+    "id": "ex02",
+    "likelihood": 97,
+    "likelihood_reason": "Kern-Hefteintrag und Stundenzusammenfassung vom 30.11./01.12. (Bovelli).",
+    "topic": "udssr_zerfall",
+    "topic_label": "2.4 Das Ende der Sowjetunion",
+    "type": "konzept_rahmen",
+    "type_label": "Struktur- & Erklärungsmodell",
+    "max_punkte": 18,
+    "estimated_min": 15,
+    "title": "Der Teufelskreis des Zerfalls der Sowjetunion unter Gorbatschow",
+    "prompt": "Erläutern Sie strukturell, wie die Wirtschaftskrise der Sowjetunion in den 1980er-Jahren in einen politischen Teufelskreis mündete und warum ausgerechnet Michail Gorbatschows Reformkurs (Glasnost, Perestroika, Aufgabe der Breschnew-Doktrin) den Zerfall der UdSSR nicht aufhielt, sondern beschleunigte.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Der exakte Kreislauf aus 26_12_01_HE_BOVELLI.pdf muss klar sichtbar werden: Ursachen -> Wirtschaftskrise -> Unzufriedenheit -> Unterdrückung/Zensur (Breschnew-Doktrin) -> Probleme nicht gemeldet -> Ineffizienz + Vertrauensverlust -> Ostblock unfinanzierbar -> Glasnost/Perestroika -> Ablösung & Kollaps.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Strukturelle Ausgangsursachen der Wirtschaftskrise",
+        "details": "Ineffiziente sozialistische Planwirtschaft ohne freien Markt/Anreize, kostspieliges Wettrüsten mit den USA ('imperiale Überdehnung') und der verlustreiche Afghanistankrieg (1979–1989)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Den politischen Teufelskreis präzise erklären",
+        "details": "Wirtschaftskrise erzeugt Unzufriedenheit -> Reaktion des Systems ist stärkere Unterdrückung, Zensur und Absicherung über die Breschnew-Doktrin -> Angst sorgt dafür, dass Missstände nicht mehr nach oben gemeldet werden -> Ineffizienz und Versorgungskrise verschärfen sich weiter + Vertrauensverlust der Mitgliedsstaaten."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Gorbatschows Gegenkurs und dessen ursprüngliches Ziel",
+        "details": "Ab 1985 Glasnost (Offenheit/Abbau von Zensur), Perestroika (wirtschaftlicher/politischer Umbau) und Aufgabe der Breschnew-Doktrin (hochverschuldete Ostblockstaaten waren ohnehin nicht mehr finanzierbar). Ziel: Rettung und Modernisierung des Sozialismus, NICHT dessen Abschaffung."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Paradoxe Wirkung: Warum Reformen zum Kollaps führten",
+        "details": "Offenheit deckte Krisen (z.B. Tschernobyl 1986) auf statt Vertrauen zu schaffen; nationale Unabhängigkeitsbewegungen (Baltikum, Kaukasus/Bergkarabach, Ukraine, Russland unter Jelzin) nutzten den neuen Handlungsspielraum; nach dem gescheiterten Augustputsch 1991 löste sich die UdSSR im Dezember 1991 (GUS) auf."
+      }
+    ]
+  },
+  {
+    "id": "ex03",
+    "likelihood": 96,
+    "likelihood_reason": "Zweiter Kern-Hefteintrag vom 01.12. (Bovelli) — direktes Kausalmodell.",
+    "topic": "russland_1990er",
+    "topic_label": "2.5 Russland in den 1990ern",
+    "type": "konzept_rahmen",
+    "type_label": "Struktur- & Erklärungsmodell",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Warum Jelzins „Schocktherapie“ scheiterte — und Putins Aufstieg vorbereitete",
+    "prompt": "Erklären Sie schrittweise die wirtschaftlichen und sozialen Mechanismen, durch die Boris Jelzins radikale Marktreformen („Schocktherapie“ aus Liberalisierung und Privatisierung) in den 1990er-Jahren scheiterten, und zeigen Sie auf, inwiefern diese Entwicklung den späteren Aufstieg Wladimir Putins begünstigte.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Der zweigeteilte Kausalbaum aus 26_12_01_HE_BOVELLI.pdf: (1) Profitable Betriebe -> zu teuer für verarmte Bevölkerung -> Oligarchien; (2) Unprofitable Betriebe -> unverkauft -> weniger Güter (+ keine Preisbindung -> drastisch steigende Preise/Inflation) & weniger Jobs (-> Schwarzmarkt/Kriminalität) -> katastrophale soziale Lage -> Wunsch nach Stabilität unter Putin.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 3,
+        "kriterium": "Konzept der Schocktherapie definieren",
+        "details": "Schneller Übergang von der Plan- zur Marktwirtschaft ab 1992 (Jelzin/Gajdar) durch sofortige Preisliberalisierung (Abschaffung staatlicher Preisbindung) und massenhafte Privatisierung von Staatsbetrieben."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Zweig 1: Profitable Betriebe & Entstehung der Oligarchien",
+        "details": "Die verarmte Bevölkerung besaß kaum eigenes Kapital für eine echte Teilhabe an der Marktwirtschaft; wenige vernetzte Akteure kauften rentable Betriebe und Rohstoffkonzerne günstig auf -> Entstehung mächtiger Oligarchien und extremer sozialer Ungleichheit."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Zweig 2: Unprofitable Betriebe, Inflation & soziales Chaos",
+        "details": "Unrentable Großbetriebe fanden keine Käufer und brachen ein -> (a) schrumpfendes Güterangebot traf auf aufgehobene Preisbindung -> drastisch steigende Preise (Hyperinflation) statt sinkender Marktpreise; (b) Massenarbeitslosigkeit -> Ausbreitung von Schwarzmarkt, Kriminalität und Armut."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Brücke zu Wladimir Putin (2000)",
+        "details": "Die katastrophale soziale Lage zerstörte das Vertrauen in Demokratie und Marktwirtschaft; breite Bevölkerungsschichten sehnten sich nach Ruhe, Ordnung und einem starken Staat — genau das versprach Putin ab 2000 (begünstigt zusätzlich durch Jelzins starke Präsidialverfassung von 1993)."
+      }
+    ]
+  },
+  {
+    "id": "ex04",
+    "likelihood": 95,
+    "likelihood_reason": "Schlüsselquelle in Buch Scans (Text S.87) + Buchaufgabe 2a (S.88) mit M6, M7, M8.",
+    "topic": "russland_putin",
+    "topic_label": "2.6 Russland unter Putin",
+    "type": "schriftquelle",
+    "type_label": "Schriftliche Primärquelle",
+    "max_punkte": 20,
+    "estimated_min": 18,
+    "title": "Putins Rede auf der Münchner Sicherheitskonferenz (2007, M6) kritisch überprüfen",
+    "prompt": "Arbeiten Sie die zentralen Vorwürfe und Ziele aus Wladimir Putins Rede auf der Münchner Sicherheitskonferenz (2007) heraus und überprüfen Sie seine Aussagen zur NATO-Osterweiterung kritisch mithilfe der Karte M7 und Ihres historischen Fachwissens (u.a. 2+4-Vertrag, NATO-Russland-Grundakte, Sichtweise osteuropäischer Staaten).",
+    "media": [
+      "/static/media/karte_nato_m7_s90.jpg"
+    ],
+    "media_caption": "M7: NATO-Mitgliedstaaten und Erweiterungswellen (Stand 2024, S. 90).",
+    "source_title": "Kernaussagen aus Putins Münchner Rede (10. Februar 2007, nach M6 S. 89–90)",
+    "source_text": "In seiner Rede wirft Putin der NATO vor, sie rücke mit ihren militärischen Strukturen direkt an die russischen Grenzen vor. Dies habe nichts mit der Modernisierung des Bündnisses oder der Sicherheit Europas zu tun, sondern sei eine Provokation, die das gegenseitige Vertrauen zerstöre. Putin fragt, gegen wen sich die Erweiterung richte, und erinnert an angebliche westliche Zusicherungen nach dem Ende des Warschauer Pakts (u.a. eine Aussage von NATO-Generalsekretär Manfred Wörner 1990 über den Verzicht auf Truppenstationierung jenseits der BRD-Grenzen). Russland habe 1990 freiwillig für Demokratie und Offenheit gestimmt, doch nun würden Europa wieder neue Trennungslinien aufgezwungen.",
+    "teacher_hint": "Wichtiger Wendepunkt aus Buch Scan Text S.87! Überprüfung muss zeigen: (1) Kein völkerrechtlich bindendes Nicht-Erweiterungsversprechen 1990 (2+4-Vertrag galt nur für das vereinte Deutschland; vgl. Spohr M8); (2) 1997 akzeptierte Russland in der NATO-Russland-Grundakte den Verzicht auf ein Vetorecht; (3) Freie Bündniswahl & Schutzbedürfnis der ehem. Ostblockstaaten vs. russisches Bedrohungsgefühl/Einflusszonen-Anspruch.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Formale Einordnung & zentrale Vorwürfe Putins",
+        "details": "Rede vom Februar 2007 auf der Münchner Sicherheitskonferenz; Wendepunkt weg von der Kooperation der frühen 2000er. Kernvorwürfe: NATO-Osterweiterung als Provokation/Bedrohung, angeblicher Bruch westlicher Sicherheitszusagen von 1990, Errichtung neuer Trennungslinien."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Rhetorische Strategie & politische Intention",
+        "details": "Inszeniert Russland als gutwilliges, arglistig getäuschtes Opfer; delegitimiert die europäische Friedensordnung nach 1991, um Russlands Anspruch auf eine eigene geopolitische Einfluss-/Pufferzone und spätere Konfrontation zu rechtfertigen."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Einbeziehung der Karte M7 (Erweiterungswellen)",
+        "details": "Korrektes Benennen der Erweiterungsschritte Richtung Osten (1999 Polen/Tschechien/Ungarn, 2004 Baltikum/Osteuropa bis an Russlands Grenze, später Balkan sowie 2023/24 Finnland & Schweden erst als Folge des russischen Ukraine-Kriegs)."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 8,
+        "kriterium": "Kritische historische Überprüfung (Faktencheck & Multiperspektivität)",
+        "details": "(1) Historische Akten (Spohr M8) zeigen kein bindendes Versprechen gegen NATO-Osterweiterung — der 2+4-Vertrag 1990 bezog sich nur auf Ostdeutschland; (2) in der NATO-Russland-Grundakte 1997 verzichtete Russland auf ein Veto gegen Beitritte; (3) osteuropäische Staaten traten freiwillig aus Angst vor neuer russischer Hegemonie bei (freie Bündniswahl); (4) ausgewogene Differenzierung: Auch wenn kein Vertragsbruch vorlag, empfand Russland die Erweiterung subjektiv als Statusverlust ('postimperiales Trauma') und Sicherheitsproblem."
+      }
+    ]
+  },
+  {
+    "id": "ex05",
+    "likelihood": 94,
+    "likelihood_reason": "Direkt aus Nicole Lenthes eigener Stundenzusammenfassung (09.11., 26_11_09_SZ_LENTHE.pdf).",
+    "topic": "usa_kalter_krieg",
+    "topic_label": "2.1–2.2 USA nach 1945 & im Kalten Krieg",
+    "type": "schriftquelle",
+    "type_label": "Schriftliche Primärquelle",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Truman-Doktrin & Marshall-Plan (1947): Haben die USA den Kalten Krieg provoziert?",
+    "prompt": "Arbeiten Sie die politischen Grundgedanken der Truman-Doktrin (12. März 1947) und des Marshall-Plans (Juni 1947) heraus. Beurteilen Sie anschließend differenziert, inwiefern die USA den Ausbruch des Kalten Krieges mitverursacht oder provoziert haben.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kernpositionen von Harry S. Truman (12.03.1947) und George C. Marshall (05.06.1947)",
+    "source_text": "Truman-Doktrin (Rede vor dem US-Kongress, 12.03.1947): Truman beschreibt eine Welt, in der jede Nation zwischen zwei unvereinbaren Lebensformen wählen müsse — einerseits einer freien Lebensform auf Basis von Mehrheitswillen, freien Wahlen und Grundrechten, andererseits einer Lebensform gestützt auf Minderheitsherrschaft, Terror und Zensur. Er erklärt es zur Aufgabe der USA, freien Völkern bei der Verteidigung ihrer Freiheit gegen Unterwerfung zu helfen.\nMarshall-Plan / ERP (Rede an der Harvard-Universität, 05.06.1947): US-Außenminister Marshall betont, das Hilfsprogramm richte sich gegen Hunger, Armut und Chaos — nicht gegen ein bestimmtes Land. Ziel sei die Wiederherstellung einer leistungsfähigen Weltwirtschaft, damit freiheitliche politische Institutionen gedeihen könnten. Regierungen, die den Wiederaufbau blockierten oder menschliches Elend politisch ausnutzten, könnten keine US-Hilfe erwarten.",
+    "teacher_hint": "Nicole Lenthes exaktes Urteil aus 26_11_09_SZ_LENTHE.pdf: Erst gemeinsames Ziel 'Kein erneuter Weltkrieg' (UN-Gründung 1945), dann schneller Systemgegensatz (Demokratie/Kapitalismus vs. Rätesystem/Kommunismus). Fazit: Zu viel zu sagen, die USA hätten den Kalten Krieg allein provoziert — aber durch die Betonung des Systemgegensatzes und ihren Führungsanspruch haben sie ihn 'zumindest angebahnt'.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Ausgangslage 1945: UN-Friedensziel vs. Systemgegensatz",
+        "details": "In der Endphase des 2. Weltkriegs gemeinsames Ziel 'Kein erneuter Weltkrieg' -> Gründung der UNO 1945 (USA & UdSSR beteiligt, Bekenntnis zu friedlicher Konfliktlösung). Kurz darauf bricht der Systemgegensatz auf (Demokratie/Kapitalismus vs. Rätesystem/Kommunismus)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Analyse der Truman-Doktrin (Containment-Politik)",
+        "details": "Zwei-Lager-Weltbild (Freiheit vs. Unterdrückung); Anspruch der USA, freien Nationen bei der Bewahrung ihrer Freiheit zu helfen -> politisch-ideologische Grundlage der Containment-Politik (Eindämmung weiterer kommunistischer Expansion)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Analyse des Marshall-Plans (ERP) & sowjetische Reaktion",
+        "details": "Wirtschaftshilfe zur Stabilisierung Europas, geknüpft an ein Bekenntnis zu westlichen Werten/Marktwirtschaft (wirtschaftliche Stabilität soll Immunisierung gegen Kommunismus schaffen). Formal an ganz Europa gerichtet, faktisch Annahmeverbot für Ostblockstaaten durch die UdSSR -> Vertiefung der Spaltung."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Differenzierte Beurteilung der US-Verantwortung",
+        "details": "Kein einseitiger Provokationsvorwurf (auch die UdSSR betrieb gezielte Sowjetisierung in Osteuropa / Satellitenstaaten), ABER die USA bahnten den Kalten Krieg durch die scharfe Betonung der Systemunterschiede, die politische Bindung von Hilfsgeldern und ihren Führungsanspruch (Sendungsbewusstsein) gegenüber dem Westen maßgeblich mit an."
+      }
+    ]
+  },
+  {
+    "id": "ex06",
+    "likelihood": 93,
+    "likelihood_reason": "Direkter Treffer zu Nicole Lenthes E-Mail-Tipp („eine Statistik einmal so vorzunehmen“) — zentrale UdSSR-Daten S. 79.",
+    "topic": "udssr_zerfall",
+    "topic_label": "2.4 Das Ende der Sowjetunion",
+    "type": "statistik_karte",
+    "type_label": "Statistik- & Kartenanalyse",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Statistikanalyse M5–M8: Wirtschaftskrise der UdSSR in den 1980er-Jahren",
+    "prompt": "Werten Sie die Statistiken M5 bis M8 (S. 79) zur wirtschaftlichen und sozialen Entwicklung der Sowjetunion systematisch aus. Ordnen Sie die Befunde in den historischen Zusammenhang der 1980er-Jahre ein (Stichwort: „verarmte Supermacht“) und benennen Sie Grenzen der Aussagekraft dieser Daten.",
+    "media": [
+      "/static/media/statistik_udssr_m5_m8_s79.jpg"
+    ],
+    "media_caption": "M5: Wirtschaftsentwicklung UdSSR 1985–1990 (in %); M6: BIP/Kopf UdSSR vs. USA; M7: Auslandsschulden UdSSR 1981–1989; M8: Gesundheitsausgaben (S. 79).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Klassisches 3-Schritte-Schema für Statistiken: (1) Formalia (Titel, Zeitraum, Einheiten — Achtung: M5 sind prozentuale Veränderungsraten, M6/M7 absolute Dollarwerte!); (2) Trends, Brüche (Einbruch ab 1988/89 ins Negative in M5; Verdreifachung der Schulden in M7; wachsende Schere zu den USA in M6); (3) Historische Erklärung (Planwirtschaft, Rüstungslast, Ölpreisverfall) + Quellenkritik (offizielle sowjetische Zahlen oft geschönt, keine Ursachen im Schaubild selbst).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 3,
+        "kriterium": "Formale Erfassung der Statistiken",
+        "details": "Korrekte Unterscheidung der vier Darstellungen inkl. Zeitraum und Einheiten: M5 prozentuale Wachstumsraten 1985–1990 (Liniendiagramm); M6 BIP/Kopf in USD 1950–1990; M7 Auslandsschulden in Mrd. USD 1981–1989; M8 Steigerung der Pro-Kopf-Gesundheitsausgaben gegenüber 1960 in %."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Präzise Beschreibung von Trends, Brüchen & Vergleichen",
+        "details": "M5: Nach anfänglichem leichtem Plus (1985–88) stürzen ab 1988/89 alle drei Kurven (BSP, Industrie, Landwirtschaft) drastisch ins Minus (-2% bis -3,5%). M6: Sowjetisches BIP/Kopf stagniert 1980–90 (~6.437 auf ~6.871 USD), während die USA von 18.577 auf 23.214 USD steigen -> Schere wird immer größer. M7: Auslandsschulden steigen von 16,6 (1981) auf 44,4 Mrd. USD (1989) — fast Verdreifachung. M8: Deutlicher Rückstand bei Gesundheitsinvestitionen gegenüber USA und Frankreich."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 6,
+        "kriterium": "Historische Einordnung („verarmte / überdehnte Supermacht“)",
+        "details": "Verbindung zu strukturellen Ursachen: Ineffizienz/Innovationsstau der Planwirtschaft, riesige Rüstungsausgaben (Wettrüsten mit USA trotz viel kleinerer Wirtschaftsleistung, Gestwa M4), sinkende Energie-/Ölpreise in den 1980ern, Afghanistankrieg sowie Chaos während der halbherzigen Perestroika-Reformen ab 1988/89 -> Versorgungskrise und Legitimitätsverlust."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Quellenkritik / Grenzen der Aussagekraft",
+        "details": "Statistiken zeigen Symptome/Zahlen, erklären aber nicht direkt politische Ursachen (z.B. Nationalitätenkonflikte); offizielle sowjetische Wirtschaftsdaten waren zudem häufig geschönt (z.B. fragwürdige BSP-Spitze 1988 in M5); reine Durchschnitts-/BIP-Werte erfassen Schwarzmarkt, Konsumgütermangel und regionale Unterschiede innerhalb der UdSSR nicht direkt."
+      }
+    ]
+  },
+  {
+    "id": "ex07",
+    "likelihood": 92,
+    "likelihood_reason": "Direkt aus Stundenzusammenfassung & Hefteintrag vom 17.11. (Szabo) + offene Leitfrage am Stundenende.",
+    "topic": "usa_nach_1990",
+    "topic_label": "2.3 USA: Weltpolitik nach 1990",
+    "type": "historiker",
+    "type_label": "Historiker- / Politikwissenschaftler-Urteil",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Brzezinski (M4): Die USA als „einzige globale Supermacht“ — und was davon blieb",
+    "prompt": "Stellen Sie dar, anhand welcher Kriterien der Politikwissenschaftler Zbigniew Brzezinski die globale Sonderstellung der USA nach dem Kalten Krieg begründet. Beurteilen Sie anschließend fundiert die im Unterricht offengebliebene Frage, inwiefern die USA diese umfassende Supermacht-Stellung in den letzten 20–25 Jahren behaupten konnten.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kernaussage Zbigniew Brzezinski (nach M4 S. 74)",
+    "source_text": "Brzezinski beschreibt die USA nach dem Ende des Kalten Krieges als einzigartig, weil sie in vier entscheidenden Domänen globaler Macht unangefochten führen: (1) weltweite Militärpräsenz, (2) wirtschaftliche Zugkraft als Motor globalen Wachstums, (3) technologischer Innovationsvorsprung und (4) weltweite kulturelle Ausstrahlung (besonders auf junge Generationen). Gestützt wird diese Vorherrschaft durch ein globales Netzwerk aus Bündnissen und Koalitionen (vor allem die NATO). Erst das Zusammenspiel aller vier Bereiche mache die USA zur einzigen umfassenden globalen Supermacht.",
+    "teacher_hint": "Achtung auf exakte 4 Domänen laut Brzezinski (Militär, Wirtschaft, Technologie, Kultur — im handschriftlichen HE stand versehentlich 'Politik' statt Technologie!). Und besonders wichtig: Das 'Zusammenspiel' dieser Faktoren betonen + abwägende Gegenwartsbeurteilung (Prestige-Verlust durch Irak 2003, Abu Ghraib, Afghanistan 2021, Aufstieg Chinas & Aggression Russlands vs. weiterhin immense militärische, technologische & wirtschaftliche Stärke).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Brzezinskis vier Machtdomänen & Bündnissystem exakt benennen",
+        "details": "Militär (weltweite Stützpunkte/Präsenz), Wirtschaft (Lokomotive des Wachstums), Technologie (Innovationsvorsprung) und Kultur (weltweite Anziehungskraft / Soft Power), abgesichert durch Bündnisse (v.a. NATO)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 3,
+        "kriterium": "Schlüsselprinzip des „Zusammenspiels“ erklären",
+        "details": "Andere Staaten (z.B. Deutschland, Japan, heute China) fordern die USA in einzelnen Bereichen heraus, doch erst die gleichzeitige Dominanz in ALLEN vier Dimensionen definiert die umfassende globale Supermacht."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Argumente für den Macht- und Ansehensverlust (seit ca. 2000)",
+        "details": "Massiver Vertrauens- und Ansehensverlust durch Alleingänge und Völkerrechtsbrüche (Kosovo 1999 ohne UN-Mandat, Irakkrieg 2003, Folterskandal Abu Ghraib), Scheitern des Nation Building in Afghanistan (Abzug 2021), innenpolitische Polarisierung sowie Aufstieg Chinas (Wirtschaft/Tech) und Rückkehr Russlands als aggressiver geopolitischer Akteur -> Übergang von unipolarer zu multipolarer Rivalität."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Gegenargumente & abgewogenes Gesamturteil",
+        "details": "Trotz Ansehensverlust bleiben die USA militärisch (höchster Etat, NATO), technologisch (Big Tech/KI), wirtschaftlich (Dollar, Kapitalmärkte) und kulturell eine herausragende Weltmacht; jedoch sind sie heute nicht mehr die unangefochtene 'einzige' Supermacht im Sinne der 1990er-Jahre."
+      }
+    ]
+  },
+  {
+    "id": "ex08",
+    "likelihood": 91,
+    "likelihood_reason": "Beide Karikaturen am 30.11. & 01.12. im Unterricht diskutiert und direkt im Hefteintrag abgedruckt (HE_BOVELLI).",
+    "topic": "udssr_zerfall",
+    "topic_label": "2.4 Das Ende der Sowjetunion",
+    "type": "karikatur",
+    "type_label": "Karikaturanalyse",
+    "max_punkte": 20,
+    "estimated_min": 18,
+    "title": "Doppel-Karikaturanalyse: Gorbatschow an vier Klavieren (1987) & „The Great Liberal Tsar“ (1988)",
+    "prompt": "Analysieren Sie die beiden im Unterricht behandelten Karikaturen zu Michail Gorbatschow (Peter Leger 1987 und Michael Cummings 1988) und beurteilen Sie kritisch, inwieweit die jeweiligen Kernaussagen Gorbatschows tatsächlicher politischer Lage gerecht werden.",
+    "media": [
+      "/static/media/karikatur_gorbatschow_klaviere_m11_s81.jpg",
+      "/static/media/karikatur_gorbatschow_tsar_m2_s77.jpg"
+    ],
+    "media_caption": "Links: M11 Peter Leger (Süddeutsche Zeitung, 1987). Rechts: M2 Michael Cummings (Sunday Express, 28.02.1988): „Das ist erschreckend, die Leibeigenen glauben das, was ich sage!“",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Exakte Unterrichtsbewertung aus 26_12_01_SZ_BOVELLI.pdf: (1) Vier Klaviere erwecken fälschlich den Eindruck freiwilliger Unentschlossenheit/Überforderung aus Wahl — tatsächlich zwang die Krise an allen Fronten ihn zum gleichzeitigen Handeln! (2) 'Great Liberal Tsar' unterstellt zynisches PR-Marketing — blendet aus, dass niemand ihn zum Reformkurs nötigte und seine Reformen reale Öffnungsschritte waren (auch wenn er die Nationalitätenfrage unterschätzte).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Beschreibung & Deutung: Leger (1987, vier Klaviere)",
+        "details": "Gorbatschow sitzt breitbeinig auf einem Hocker und spielt mit Händen und Füßen gleichzeitig auf vier Klavieren ('Abrüstung', 'Reformen', 'Demokratisierung', 'Entspannung'). Aussage: Er versucht zu viele hochkomplexe politische Baustellen gleichzeitig zu bedienen und wirkt überfordert / unentschlossen."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Beschreibung & Deutung: Cummings (1988, Liberal Tsar)",
+        "details": "Gorbatschow in prunkvoller Zaren-/Militäruniform auf einem Podest aus 'Glasnost' und 'Perestroika', entsetzt vor Demonstranten mit Schildern ('Freedom for Armenia/Estonia'). Aussage: Er sei im Kern ein autoritärer Zar, der Reformbegriffe nur als Fassade nutzt und erschrickt, als die Völker sie ernst nehmen."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Kritische Beurteilung der Leger-Karikatur",
+        "details": "Das Bild suggeriert fälschlich freiwillige Unentschlossenheit oder Selbstüberschätzung. Tatsächlich war das gleichzeitige Handeln strukturell zwingend: Ohne Abrüstung/Entspannung gab es kein Geld für Wirtschaftsreformen, und ohne Öffnung ließ sich die verkrustete Bürokratie nicht aufbrechen."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Kritische Beurteilung der Cummings-Karikatur",
+        "details": "Treffend erfasst wird, dass Gorbatschow von der Wucht der Nationalitätenkonflikte (Armenien/Bergkarabach, Baltikum 1988) überrascht wurde. Jedoch ist die Darstellung als bloßes 'Marketing' unfair: Niemand zwang ihn zu Glasnost/Perestroika, und seine Reformen waren echte Öffnungsschritte hin zu mehr Freiheit."
+      }
+    ]
+  },
+  {
+    "id": "ex09",
+    "likelihood": 90,
+    "likelihood_reason": "Zweite Hälfte der Stunde vom 17.11. (SZ_SZABO & HE_SZABO) — inkl. der klassischen UN-Mandat-Falle!",
+    "topic": "usa_nach_1990",
+    "topic_label": "2.3 USA: Weltpolitik nach 1990",
+    "type": "konzept_rahmen",
+    "type_label": "Struktur- & Erklärungsmodell",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Vom Ansehensgewinn zum Ansehensverlust: Desert Storm (1991) vs. Balkan (1995 & 1999)",
+    "prompt": "Vergleichen Sie das US-amerikanische Eingreifen in der Operation „Desert Storm“ (1991) mit den Interventionen auf dem Balkan (Bosnien 1995 und Kosovo 1999) im Hinblick auf Ausgangslage, völkerrechtliche Legitimation, Rolle der NATO und Wirkung auf das internationale Ansehen der USA.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "ACHTUNG AUF DEN FEHLER IN DER SCHÜLER-SZ VOM 17.11.: Der Kosovoeinsatz 1999 fand OHNE UN-Mandat statt (nicht mit)! Genau dieser Kontrast (Desert Storm = MIT UN-Mandat -> Ansehensgewinn vs. Kosovo = OHNE UN-Mandat + NATO out-of-area -> heftige Kontroverse & Ansehensverlust) ist der ganze Punkt der Stunde!",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Operation Desert Storm (17.01.–28.02.1991)",
+        "details": "Ausgangslage: Saddam Hussein besetzt Kuwait wegen hoher Schulden und Ölinteressen. Reaktion: USA führen breite internationale Koalition MIT UN-Mandat zur Befreiung Kuwaits -> schneller militärischer Erfolg, Irak zieht sich zurück, deutlicher Ansehensgewinn der USA."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Ausgangslage Balkan & Sinnkrise der NATO",
+        "details": "Nach dem Ende des Kalten Krieges entfällt der gemeinsame Feind (UdSSR) -> Sinn- und Legitimationskrise der NATO ('out of area or out of business', Koschut M5). Bürgerkriege beim Zerfall Jugoslawiens zwingen zur Suche nach neuen Aufgaben außerhalb des Bündnisgebiets."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Bosnien (1995) vs. Kosovo (1999) präzise unterscheiden",
+        "details": "Bosnien 1995: Nach Srebrenica US-/NATO-Luftangriffe gegen serbische Stellungen, amerikanische Friedensvermittlung (Dayton) + 20.000 US-Soldaten ('Operation Joint Endeavor') -> zeigt, dass Europa militärisch auf die USA angewiesen ist. Kosovo 1999: NATO-Luftangriffe gegen Jugoslawien OHNE Mandat des UN-Sicherheitsrats, begründet als 'humanitäre Intervention' gegen ethnische Säuberungen."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Vergleichende Deutung des Ansehenswandels",
+        "details": "Während Desert Storm als legitimierte Verteidigung des Völkerrechts das US-Ansehen stärkte, sorgte die zunehmende Dominanz der USA in der NATO bei Out-of-Area-Einsätzen — besonders dem völkerrechtlich umstrittenen Kosovoeinsatz ohne UN-Mandat — für scharfe Kontroversen, das Etikett 'Weltpolizei' und beginnenden Ansehensverlust."
+      }
+    ]
+  },
+  {
+    "id": "ex10",
+    "likelihood": 89,
+    "likelihood_reason": "Direkter Lehrer-Buchscan (Text S.86 2.png) — komplette Innenpolitik Putins.",
+    "topic": "russland_putin",
+    "topic_label": "2.6 Russland unter Putin",
+    "type": "konzept_rahmen",
+    "type_label": "Struktur- & Erklärungsmodell",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Innenpolitik unter Putin: Von der „gelenkten Demokratie“ zu Autokratie & Oligarchie",
+    "prompt": "Erklären Sie, warum Wladimir Putin ab dem Jahr 2000 zunächst breite Zustimmung in der russischen Bevölkerung genoss, und arbeiten Sie systematisch heraus, mit welchen Mitteln er Russland schrittweise von einer demokratischen Fassade („gelenkte Demokratie“) zu einer Mischung aus Autokratie und Oligarchie umbaute.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Stützt sich direkt auf Buch Scans/Text S.86 2.png: Legitimationsbasis (Terrorismusbekämpfung/Tschetschenien, Stabilitätsversprechen, steigende Öl-/Gaspreise -> Schuldenrückzahlung & pünktliche Renten) + Instrumente des Umbaus ('unter dem Vorwand der Stabilisierung', Einiges Russland, Geheimdienst/Militär, Justiz, Medien-Gleichschaltung, Wahlfälschung 2011, NGO-Verbote, Morde wie Nemzow 2015, fehlende Gewaltenteilung).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Gründe für Putins anfängliche Popularität (ab 2000)",
+        "details": "Demokratische Wahl am 06.05.2000 nach Jelzins Krisenjahrzehnt (Armut, Kriminalität, Korruption). Putin profilierte sich als harter Terrorismusbekämpfer (tschetschenische Anschläge) und versprach Ruhe, Ordnung und Wachstum. Steigende Öl- und Gaspreise ermöglichten Schuldenrückzahlung und pünktliche Sozialleistungen/Renten."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 6,
+        "kriterium": "Mechanismen des Umbaus zum autoritären Staat",
+        "details": "Unter dem Vorwand der Stabilisierung: Machtkonzentration beim Präsidenten; untergeordnete Rolle des Parlaments (Putin-Partei 'Einiges Russland' ab 2003 Mehrheit); steigender Einfluss von Geheimdienst (FSB) und Militär auf Politik und Justiz (ab 2012 dominierend); Gleichschaltung von Presse, Rundfunk und TV zur Indoktrination."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 3,
+        "kriterium": "Umgang mit Protesten, Zivilgesellschaft und Opposition",
+        "details": "Nach gefälschten Parlamentswahlen 2011 (Massendemonstrationen in Moskau) massive Einschränkung von Meinungs- und Versammlungsfreiheit; Verbot von NGOs (z.B. Amnesty International); Ermordung prominenter Kritiker (z.B. Boris Nemzow 2015)."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 3,
+        "kriterium": "Systemcharakterisierung präzise auf den Punkt bringen",
+        "details": "Übergang von einer 'gelenkten Demokratie' zu einer Mischung aus Autokratie und Oligarchie: Demokratische Institutionen (Wahlen, Parlament) bestehen formal weiter, doch faktisch existiert keine Gewaltenteilung mehr, sondern eine Alleinherrschaft der Exekutive bei systematischer Verletzung von Menschenrechten."
+      }
+    ]
+  },
+  {
+    "id": "ex11",
+    "likelihood": 88,
+    "likelihood_reason": "Direkt aus dem Lehrer-Arbeitsblatt AB_Lösung.pdf (Außenpolitik der USA im Kalten Krieg).",
+    "topic": "usa_kalter_krieg",
+    "topic_label": "2.1–2.2 USA nach 1945 & im Kalten Krieg",
+    "type": "konzept_rahmen",
+    "type_label": "Struktur- & Erklärungsmodell",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Containment vs. Rollback: Koreakrieg (1950–53) und Vietnamkrieg (1955–75) im Vergleich",
+    "prompt": "Vergleichen Sie den Koreakrieg (1950–1953) und den Vietnamkrieg (1955–1975) anhand des Schemas Mittel, Ziele und Folgen. Erklären Sie insbesondere, warum der Vietnamkrieg trotz militärischer Überlegenheit der USA zu einem historischen Wendepunkt für das amerikanische Ansehen wurde.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Direktes Wissen aus AB_Lösung.pdf + Ergänzung Dominotheorie & Glaubwürdigkeit (Greiner M13): Korea = UN-Mandat, Containment, 38. Breitengrad gesichert; Vietnam = Rollback, Dominotheorie, Bodentruppen/Napalm/Agent Orange gegen Guerilla-Taktik, unzensierte Medien -> globale Proteste, Niederlage & Glaubwürdigkeitsverlust.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Koreakrieg (Mittel, Ziele, Folgen)",
+        "details": "Mittel: Militäreinsatz im Rahmen eines UN-Mandats, massive Entsendung von US-Truppen für Südkorea. Ziele: Containment (Eindämmung kommunistischer Ausbreitung in Ostasien), Erhalt eines unabhängigen Südkoreas. Folgen: Millionen Tote, Zementierung der Teilung am 38. Breitengrad, Südkorea vor kommunistischer Übernahme bewahrt."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Vietnamkrieg (Mittel, Ziele, Folgen)",
+        "details": "Mittel: Massiver Einsatz von US-Bodentruppen, flächendeckende Bombardierungen (Napalm, Agent Orange), Stützung der autoritären südvietnamesischen Regierung. Ziele: Rollback (Zurückdrängung des Kommunismus), Dominotheorie, Wahrung der US-Glaubwürdigkeit. Folgen: Enorme Opferzahlen/Zerstörungen, US-Niederlage, kommunistische Wiedervereinigung 1975."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Systematischer Vergleich (Gemeinsamkeiten & Unterschiede)",
+        "details": "Beides Stellvertreterkriege im Kalten Krieg gegen geteilte Länder in Asien. Zentrale Unterschiede: UN-Mandat in Korea vs. kein UN-Mandat in Vietnam; begrenztes Containment-Ziel (Status quo erhalten) vs. offensiveres Rollback/Guerillakrieg gegen Vietcong; Teilerfolg vs. vollständige politische und militärische Niederlage."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Erklärung des massiven US-Ansehensverlusts",
+        "details": "Die moderne Großmacht scheiterte militärisch an der Guerillataktik; nahezu unzensierte Medienberichterstattung über Kriegsgräuel (Zivilopfer, Napalm) löste weltweite Massenproteste aus und entlarvte den Widerspruch zwischen dem amerikanischen Freiheitsanspruch und brutaler Kriegführung (spätere Einsicht McNamaras: 'We were wrong')."
+      }
+    ]
+  },
+  {
+    "id": "ex12",
+    "likelihood": 87,
+    "likelihood_reason": "Direkter Lehrer-Buchscan (Text S.87 2.png & Text S.88 2.png) — Putins Außenpolitik.",
+    "topic": "russland_putin",
+    "topic_label": "2.6 Russland unter Putin",
+    "type": "konzept_rahmen",
+    "type_label": "Struktur- & Erklärungsmodell",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Putins Außenpolitik: Von der Kooperation (2000) bis zum Ukraine-Krieg (2022)",
+    "prompt": "Zeichnen Sie die phasenhafte Entwicklung der russischen Außenpolitik unter Wladimir Putin von 2000 bis 2022 nach. Erläutern Sie dabei sowohl die Eskalationsstufen im postsowjetischen Raum als auch Russlands globale und hybride Machtinstrumente gegenüber dem Westen.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Exakt aus Buch Scans/Text S.87 & S.88: Phase 1 Kooperation (EU-Handel/Energie, NATO-Russland-Rat 2002) -> Wendepunkt München 2007 -> Tschetschenien 1999–2009 -> Georgien 2008 (vom Westen unterschätztes Warnsignal!) -> Krim 2014 (Euromaidan, Schwarzmeerflotte, Scheinvolksabstimmung, folgenlose Sanktionen) -> Donbass -> Großangriff 2022 + globale Präsenz (Syrien/Assad, Libyen, Afrika) & hybride Kriegsführung (UN-Veto, Atomdrohung, Hacker, Desinformation, Rechtspopulisten).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Phase 1 (ab 2000): Pragmatische Kooperation mit dem Westen",
+        "details": "Enge Wirtschaftsbeziehungen zur EU/USA (>50% Direktinvestitionen, ~40% Außenhandel, 2/3 Erdgas- und 1/2 Erdölexporte in EU); militärische Zusammenarbeit (Abrüstungsangebot, NATO-Russland-Rat 2002)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Wendepunkt 2007 & frühe Kriege (Tschetschenien, Georgien)",
+        "details": "Münchner Sicherheitskonferenz 2007 (UdSSR-Ende = 'größte Katastrophe des 20. Jh.', Ablehnung der Friedensordnung, Angriff auf NATO-Osterweiterung). Tschetschenienkrieg 1999–2009 (Zerstörung Grosnys, >200.000 Tote). Kaukasuskrieg gegen Georgien 2008 (Besetzung/Anerkennung Abchasiens & Südossetiens + Militärreform) — vom Westen als Vorbote unterschätzt!"
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 6,
+        "kriterium": "Eskalation in der Ukraine (2014 bis 2022)",
+        "details": "Demokratische Westorientierung der Ukraine (1991 >90% für Unabhängigkeit; 2013/14 Euromaidan & Absetzung Janukowitschs) widerspricht Putins Imperiumsidee -> 2014 völkerrechtswidrige Annexion der Krim (Schwarzmeerflotte, Medienkampagne 'ur-russisch', fragwürdiges Referendum); westliche Sanktionen blieben weitgehend wirkungslos -> Anerkennung von Donezk & Luhansk -> direkter Angriffskrieg auf die Ukraine ab Februar 2022."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Globale Machtprojektion & hybride Destabilisierung",
+        "details": "Ab 2015 Rückkehr als globaler Akteur (Syrien-Eingriff zugunsten Assads, Libyen, Militärabkommen in Afrika). Machtmittel: ständiger Verweis auf Atomwaffenarsenal & territoriale Größe, Vetorecht in der UNO sowie gezielte Destabilisierung westlicher Gesellschaften durch Hackerangriffe, Desinformation und Förderung rechtspopulistischer Einflussgruppen."
+      }
+    ]
+  },
+  {
+    "id": "ex13",
+    "likelihood": 86,
+    "likelihood_reason": "Schließt direkt die offene Frage am Ende der Stunde 17.11. (Buch 2.3 S. 73 & M8 S. 75).",
+    "topic": "usa_nach_1990",
+    "topic_label": "2.3 USA: Weltpolitik nach 1990",
+    "type": "historiker",
+    "type_label": "Historiker- / Politikwissenschaftler-Urteil",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "US-Außenpolitik nach 9/11 zwischen „Idealismus“ und „Realismus“ (Posner, M8)",
+    "prompt": "Arbeiten Sie die zentrale These des Rechtswissenschaftlers Eric Posner (2021) zum Wandel der US-Außenpolitik heraus. Erläutern Sie anhand konkreter Ereignisse nach dem 11. September 2001, warum sich die USA von einer anerkannten zu einer stark kritisierten Führungsmacht entwickelten.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kernaussage Eric Posner (nach M8 S. 75, 2021)",
+    "source_text": "Posner ordnet den US-Abzug aus Afghanistan (2021) als deutlichen Bruch mit dem außenpolitischen 'Idealismus' ein, der seit den 1990er-Jahren vorherrschte — also der Vorstellung, die USA sollten ihre militärische und wirtschaftliche Macht nutzen, um weltweit Demokratie und Menschenrechte durchzusetzen. Als alleiniger Hegemon führten die USA zahlreiche Interventionen (u.a. Jugoslawien, Irak, Afghanistan, Libyen), begründet mit nationaler Sicherheit und humanitären Zielen — während das Wegschauen beim Völkermord in Ruanda (1994) später als Rechtfertigung für neue Kriege herangezogen wurde. Posner weist zugleich auf die Kritik hin, dass hinter der humanitären Rhetorik der 1990er/2000er oft schlicht eine ehrgeizige Verfolgung eigener nationaler Interessen (Realismus) gestanden haben könnte.",
+    "teacher_hint": "Schließt die offene Frage aus 26_11_17_SZ_SZABO.pdf! Wichtige Belege: 11.09.2001 -> Krieg gegen den Terror -> Afghanistan 2001–2021 (gescheitertes Nation Building), Sicherheitsstrategie 2002 (Alleingänge/Präventivschläge), Irakkrieg 2003 (völkerrechtswidrig, ohne UN-Mandat), Abu Ghraib (Folterskandal), doppelte Maßstäbe (Jugoslawien/Irak vs. Ruanda 1994), Obamas Zurückhaltung ab 2009.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Posners Leitbegriffe Idealismus vs. Realismus herausarbeiten",
+        "details": "Idealismus = Einsatz militärischer/wirtschaftlicher Macht zur weltweiten Verbreitung von Demokratie und Menschenrechten (Höhepunkt 1990er/2000er). Realismus = nüchterne Orientierung am eigenen nationalen Interesse / Rückzug aus kostspieligen Umbauprojekten (z.B. Afghanistan-Abzug 2021)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 6,
+        "kriterium": "Zentrale Stationen nach 9/11 historisch erläutern",
+        "details": "Anschläge vom 11.09.2001 (al-Qaida) -> Bushs 'Krieg gegen den Terror'; Afghanistan-Krieg ab Okt. 2001 (Sturz der Taliban, aber 20 Jahre Guerillakrieg, gescheitertes Nation Building, Abzug 2021); Sicherheitsstrategie 2002 rechtfertigt Alleingänge/Präventivkriege -> Irakkrieg 2003 (ohne UN-Mandat, als völkerrechtswidrig verurteilt)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Gründe für den internationalen Ansehensverlust",
+        "details": "Völkerrechtsbruch im Irak 2003, Folterskandal im US-Gefängnis Abu Ghraib (moralische Selbstbeschädigung) sowie der Vorwurf doppelter Maßstäbe (Intervention in Jugoslawien/Irak vs. Untätigkeit beim Völkermord in Ruanda 1994)."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Beurteilung des Spannungsfelds Idealismus/Realismus",
+        "details": "Abgewogene Einschätzung: Werte-Rhetorik diente teilweise der Legitimation geostrategischer Interessen; nach hohen Verlusten und Kosten folgte ab Obama (2009) eine vorsichtigere Linie und Forderung nach mehr NATO-Lastenteilung — doch der Aufstieg Chinas und Russlands Aggression erzwingen heute wieder stärkeres US-Engagement."
+      }
+    ]
+  },
+  {
+    "id": "ex14",
+    "likelihood": 85,
+    "likelihood_reason": "Direkt Buchaufgabe 3 S. 88 zu Putins Außenpolitik (Karikatur M9 S. 91).",
+    "topic": "russland_putin",
+    "topic_label": "2.6 Russland unter Putin",
+    "type": "karikatur",
+    "type_label": "Karikaturanalyse",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Karikaturanalyse M9: Putin auf der „Gazprom“-Rakete (Schwarwel, 2014)",
+    "prompt": "Analysieren Sie die Karikatur M9 von Schwarwel aus dem Jahr 2014 und beurteilen Sie, inwieweit sie die wirtschaftlichen Machtverhältnisse zwischen Russland und der Europäischen Union nach der Krim-Annexion zutreffend abbildet.",
+    "media": [
+      "/static/media/karikatur_gazprom_m9_s91.jpg"
+    ],
+    "media_caption": "M9: Karikatur von Schwarwel (2014) zu Gazprom und EU-Sanktionen (S. 91). Sprechblase: „Ich sehe geplanten Sanktionen der EU mit großer Spannung entgegen.“",
+    "source_title": "Hintergrundinformation",
+    "source_text": "Gazprom ist Russlands größtes Erdgasförderunternehmen mit Monopol auf den Pipeline-Export; der russische Staat ist zu 50 % beteiligt. Bis 2022 flossen rund zwei Drittel der russischen Erdgas- und die Hälfte der Erdölexporte in EU-Länder.",
+    "teacher_hint": "Verknüpfung zu Text S.87 (Energieabhängigkeit der EU) & Text S.88 (westliche Sanktionen nach Krim 2014 blieben weitgehend wirkungslos). In der Beurteilung aber auch die Kehrseite nennen: gegenseitige Abhängigkeit (Russland brauchte ebenfalls die EU-Devisen/Direktinvestitionen!).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 3,
+        "kriterium": "Basisinformationen & Kontext",
+        "details": "Zeichner Schwarwel, Jahr 2014 (Kontext: völkerrechtswidrige Annexion der Krim und Diskussion über westliche Wirtschaftssanktionen gegen Russland)."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Bildelemente beschreiben & deuten",
+        "details": "Putin mit freiem Oberkörper und Superhelden-Umhang reitet siegessicher auf einer brennenden schwarzen Rakete/Pipeline ('GAZPROM') = Inszenierung als starker Mann, Energie als geopolitische Waffe; an den Kabeln/Rohren hängen gefesselte bzw. abhängige Länder (GER, UKR, GR, CZE, SLO, BUL) = europäische Gasabhängigkeit; ironische Sprechblase verspottet die geplanten EU-Sanktionen."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 3,
+        "kriterium": "Gesamtinterpretation",
+        "details": "Russland nutzt Europas Abhängigkeit von russischem Erdgas als Druckmittel und hält EU-Sanktionen deshalb für einen zahnlosen Tiger."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Differenzierte Beurteilung",
+        "details": "Treffend: Die EU bezog tatsächlich einen Großteil ihres Gases/Öls aus Russland (Text S.87), und die Sanktionen nach der Krim-Annexion 2014 blieben tatsächlich weitgehend folgenlos (Text S.88). Verkürzt: Die Karikatur blendet aus, dass eine gegenseitige Abhängigkeit bestand (über 50% der Direktinvestitionen und ~40% des russischen Außenhandels kamen aus der EU) und die EU nach 2022 durchaus schmerzhafte Sanktionen und einen Gas-Ausstieg einleitete."
+      }
+    ]
+  },
+  {
+    "id": "ex15",
+    "likelihood": 84,
+    "likelihood_reason": "Verknüpft Kubakrise aus AB_Lösung.pdf mit der im Kurs geforderten Karikaturanalyse (M11 S. 67).",
+    "topic": "usa_kalter_krieg",
+    "topic_label": "2.1–2.2 USA nach 1945 & im Kalten Krieg",
+    "type": "karikatur",
+    "type_label": "Karikaturanalyse",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Karikaturanalyse M11: „Auf Messers Schneide“ — Die Kubakrise 1962 (Hicks)",
+    "prompt": "Analysieren Sie die Karikatur „Auf Messers Schneide“ von Wolfgang Hicks (Oktober 1962) und ordnen Sie die Kubakrise in ihren Mitteln, Zielen und Folgen — insbesondere als Wendepunkt im Kalten Krieg — historisch ein.",
+    "media": [
+      "/static/media/karikatur_kubakrise_m11_s67.jpg"
+    ],
+    "media_caption": "M11: Wolfgang Hicks, „Auf Messers Schneide“, 1962 (S. 67).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Aus AB_Lösung.pdf + Buch 2.2: Nicht das geheime Zugeständnis der USA vergessen (Abbau der US-Raketen in der Türkei)! Und die doppelte Folge: einerseits Weitergehen des Wettrüstens, andererseits Beginn der Entspannungspolitik (Heißer Draht 1963, Teststopp 1963, Atomwaffensperrvertrag 1968).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Basisinformationen & Bildelemente",
+        "details": "Wolfgang Hicks, 1962 (Kubakrise). Weltkugel mit Nord-/Mittelamerika (USA, Mexiko, Kuba, Venezuela) liegt bzw. balanciert extrem gefährlich direkt auf der scharfen Schneide einer Klinge -> Symbol für die akute Gefahr eines alles vernichtenden Atomkriegs ('auf Messers Schneide')."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 6,
+        "kriterium": "Ursachen, Mittel und Ziele beider Seiten (AB_Lösung)",
+        "details": "UdSSR (Chruschtschow) stationiert Mittelstreckenraketen auf dem kommunistischen Kuba (Schutz Kubas, Ausgleich zu US-Raketen in der Türkei/Italien). USA (Kennedy) reagieren mit Seeblockade ('Quarantäne'), diplomatischem Druck und Atomkriegsdrohung -> Ziel: sofortiger Abzug der Raketen aus der unmittelbaren Nachbarschaft."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Lösung und unmittelbare Folgen",
+        "details": "Kompromiss durch Einlenken beider Seiten: Sowjetischer Raketenabzug aus Kuba gegen US-Nichtangriffsgarantie für Kuba UND geheimes US-Zugeständnis (Abbau der US-Raketen in der Türkei). Prestigegewinn Kennedys, zugleich weitere Rüstungsdynamik."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Beurteilung als Wendepunkt des Kalten Krieges",
+        "details": "Die Karikatur trifft die existenzielle Eskalationsgefahr genau (heute wissen Historiker, dass taktische Atomwaffen bereits einsatzbereit waren). Der Schock über die Beinahe-Katastrophe leitete jedoch erstmals Entspannungsschritte ein ('Heißer Draht' 1963, Teil-Teststopp 1963, Atomwaffensperrvertrag 1968)."
+      }
+    ]
+  },
+  {
+    "id": "ex16",
+    "likelihood": 83,
+    "likelihood_reason": "Zentrales Historikerurteil im Buch zu Gorbatschow (M12 S. 81, Aufgabe 6 S. 78).",
+    "topic": "udssr_zerfall",
+    "topic_label": "2.4 Das Ende der Sowjetunion",
+    "type": "historiker",
+    "type_label": "Historiker- / Politikwissenschaftler-Urteil",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Historikerurteil prüfen: Dietmar Neutatz (M12) über Gorbatschows Scheitern",
+    "prompt": "Arbeiten Sie die Hauptthese des Historikers Dietmar Neutatz (2013) zu den Ursachen für das Scheitern von Gorbatschows Reformpolitik heraus. Nehmen Sie kritisch Stellung, inwieweit Gorbatschow tatsächlich selbst die Hauptverantwortung am Kollaps der UdSSR trug.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kernaussage Dietmar Neutatz (nach M12 S. 81, 2013)",
+    "source_text": "Neutatz argumentiert, Gorbatschow habe einem grundlegenden Irrtum unterlegen: Er glaubte, man könne die Planwirtschaft ohne Privateigentum und echte Marktpreise leistungsfähig machen, die Partei demokratisieren ohne ihr Machtmonopol aufzugeben und durch Zensurlockerung neue Begeisterung für den Sozialismus wecken. Dass seine Reformen im wirtschaftlichen Kollaps und Zerfall des Imperiums endeten, sei daher nicht bloß Pech oder äußeren Umständen geschuldet, sondern einer prinzipiellen Verkennung der Problemlage. Besonders die Nationalitätenfrage habe Gorbatschow völlig unterschätzt: Perestroika sei zwar nicht die Ursache der Unabhängigkeitsbewegungen gewesen, habe ihnen aber erst den Durchbruch ermöglicht.",
+    "teacher_hint": "Starke Urteilsaufgabe: Neutatz betont Gorbatschows konzeptionelle Denkfehler — als Gegenperspektive strukturelle Langzeitursachen (Gestwa M4: imperiale Überdehnung, 1980er-Ölpreisverfall, Planwirtschafts-Erbe) UND Gorbatschows historische Leistung (friedliches Ende des Kalten Krieges, Verzicht auf Gewalt/Breschnew-Doktrin) einbringen!",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Neutatz' drei Kern-Fehleinschätzungen Gorbatschows",
+        "details": "(1) Wirtschaft: Glaube an effiziente Planwirtschaft ohne Privateigentum und echte Marktpreise; (2) Politik: Glaube an Demokratisierung bei gleichzeitigem Machtmonopol der KPdSU; (3) Gesellschaft/Nationen: Glaube an wachsende Zustimmung zum Sozialismus durch Glasnost und völlige Unterschätzung schwelender Nationalitätenkonflikte."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Schlüsselsatz zur Nationalitätenfrage erläutern",
+        "details": "Perestroika und Glasnost haben die nationalen Konflikte (z.B. Bergkarabach, Baltikum, Ukraine) nicht erschaffen, aber durch Meinungsfreiheit und Machtverlust der Zentrale überhaupt erst Handlungsspielräume für Unabhängigkeitsbewegungen eröffnet."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Kritische Erweiterung: Strukturelle Zwänge statt bloßer Personenschuld",
+        "details": "Gegen eine zu starke Personalisierung spricht, dass Gorbatschow ein bereits strukturell bankrottes System übernahm (Teufelskreis aus Planwirtschaft, Wettrüsten, Afghanistankrieg, sinkenden Rohstoffpreisen -> Gestwa: 'verarmte Supermacht'). Ohne Reformen wäre der Kollaps vermutlich nur verzögert oder gewaltsamer verlaufen."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Abgewogenes Gesamturteil inkl. Perspektivwechsel (West vs. Russland)",
+        "details": "Gorbatschows Reformen waren innerlich widersprüchlich (Neutatz hat recht beim Systemdilemma), dennoch verdient sein Verzicht auf militärische Niederschlagung (Ende der Breschnew-Doktrin, Friedensnobelpreis 1990) hohe Anerkennung — auch wenn viele Russen ihn bis heute für den Machtverlust verantwortlich machen."
+      }
+    ]
+  },
+  {
+    "id": "ex17",
+    "likelihood": 82,
+    "likelihood_reason": "Zentrale Streitfrage zwischen Kapitel 2.5 und 2.6 (Karte M7 + Kappeler M6 + Spohr M8).",
+    "topic": "russland_putin",
+    "topic_label": "2.6 Russland unter Putin",
+    "type": "statistik_karte",
+    "type_label": "Statistik- & Kartenanalyse",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "Karten- & Kontroversenanalyse M7: NATO-Osterweiterung (1999–2024)",
+    "prompt": "Beschreiben Sie anhand der Karte M7 (S. 90) die räumliche und zeitliche Entwicklung der NATO-Osterweiterung seit 1990. Diskutieren Sie anschließend multiperspektivisch die historische Streitfrage: War die Osterweiterung eine legitime Sicherheitsgarantie für Osteuropa oder ein schwerer Fehler gegenüber Russland?",
+    "media": [
+      "/static/media/karte_nato_m7_s90.jpg"
+    ],
+    "media_caption": "M7: NATO-Mitgliedstaaten und Beitrittsjahre bis 2024 (S. 90).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Hier lassen sich zwei Historikerpositionen brillant gegenüberstellen: Andreas Kappeler (M6 S.85: 'postimperiales Trauma' Russlands evtl. unterschätzt, ABER Schutzbedürfnis Osteuropas real) und Kristina Spohr (M8 S.90: freie Bündniswahl souveräner Staaten, kein gebrochenes 1990er-Versprechen, keine Einkreisungsabsicht).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Räumlich-zeitliche Kartenauswertung (M7)",
+        "details": "Gründungskern 1949 (Westeuropa/USA/Kanada) + Kalter Krieg (u.a. BRD 1955, Spanien 1982). Nach 1990: Wiedervereinigung Deutschlands (1990), erste Osterweiterung 1999 (Polen, Tschechien, Ungarn), große Welle 2004 (u.a. Baltikum direkt an Russlands Grenze, Rumänien, Bulgarien, Slowakei), weitere Balkanstaaten (2009–2020) sowie Finnland (2023) & Schweden (2024) als direkte Folge des Ukraine-Kriegs."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Perspektive Osteuropas & des Westens (Spohr M8)",
+        "details": "Souveräne Staaten haben das völkerrechtliche Recht auf freie Bündniswahl; die ehem. Warschauer-Pakt-Staaten drängten aus historischer Erfahrung und Angst vor neuer russischer Hegemonie selbst in die NATO. Zudem gab es 1990 kein bindendes Nicht-Erweiterungsversprechen (2+4-Vertrag galt nur für Deutschland), und 1997 wurde Russland über die NATO-Russland-Grundakte eingebunden."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Perspektive Russlands (Kappeler M6 / Putin M6)",
+        "details": "Nach dem Zerfall der UdSSR erlebte Russland ein 'postimperiales Trauma' und Statusverlust. Das Vorrücken des einstigen Gegners bis an die Grenzen Russlands (Baltikum) wurde als Sicherheitsbedrohung, Demütigung und Missachtung eigener Einflusszonen wahrgenommen — ein Narrativ, das Putin ab 2007 gezielt propagandistisch zuspitzte."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Eigenständiges, begründetes Urteil",
+        "details": "Klare Gewichtung: Auch wenn der Westen russische Befindlichkeiten diplomatisch teilweise unterschätzte, rechtfertigt dies weder ein Veto über souveräne Nachbarn noch völkerrechtswidrige Kriege; der russische Überfall auf die Ukraine 2022 bestätigte im Nachhinein gerade das Sicherheitsbedürfnis der osteuropäischen NATO-Beitrittsländer (und trieb sogar das neutrale Finnland/Schweden in die NATO)."
+      }
+    ]
+  },
+  {
+    "id": "ex18",
+    "likelihood": 81,
+    "likelihood_reason": "Zweite zentrale Statistik im Buch (M17 S. 69) zu AB_Lösung 'Rüstungswettlauf & Rüstungskontrolle'.",
+    "topic": "usa_kalter_krieg",
+    "topic_label": "2.1–2.2 USA nach 1945 & im Kalten Krieg",
+    "type": "statistik_karte",
+    "type_label": "Statistik- & Kartenanalyse",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Statistikanalyse M17: Militärausgaben der USA und UdSSR (1948–1985)",
+    "prompt": "Beschreiben und deuten Sie das Schaubild M17 (S. 69) zu den Militärausgaben der USA und der Sowjetunion zwischen 1948 und 1985. Erklären Sie dabei den Wechsel zwischen Eskalation und Rüstungskontrolle sowie die langfristige wirtschaftliche Bedeutung für das Ende des Kalten Krieges.",
+    "media": [
+      "/static/media/statistik_militaerausgaben_m17_s69.jpg"
+    ],
+    "media_caption": "M17: Militärausgaben der USA und der Sowjetunion 1948–1985 in Mrd. US-Dollar (S. 69).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Zahlen + Ereignis-Markierungen im Diagramm präzise verknüpfen (Korea 1950, Vietnam 1964–73, SALT-Verhandlungen 1969/72, Afghanistan 1979, Reagan 1981) und auf die Asymmetrie hinweisen: Gleiche absolute Ausgaben bedeuteten für die viel schwächere sowjetische Wirtschaft eine tödliche Überlastung!",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 3,
+        "kriterium": "Formalia & Grundstruktur des Schaubilds",
+        "details": "Liniendiagramm, Zeitraum 1948–1985, Einheit: Verteidigungsausgaben in Mrd. US-Dollar, Quelle: US Department of State (wichtig für Quellenkritik!), Vergleich USA vs. UdSSR mit markierten politischen Ereignissen."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Verlauf beider Kurven exakt beschreiben",
+        "details": "USA: Starker Sprung zu Beginn des Koreakriegs (~1950 auf >300 Mrd.), erneuter Peak während des Vietnamkriegs (~1968), deutlicher Rückgang nach Vietnam-Abzug & während SALT-Entspannung (1970er), dann steiler Anstieg ab Amtsantritt Ronald Reagans (1981). UdSSR: Kontinuierlicher, stetiger Aufwärtstrend fast ohne Rückgang; überholt die US-Ausgaben Mitte der 1970er und verharrt auch nach Afghanistan-Einmarsch (1979) auf extrem hohem Niveau (~350 Mrd.)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Historische Deutung: Eskalation, MAD & Entspannung",
+        "details": "Spiegelt das Prinzip von Wettrüsten und 'Gleichgewicht des Schreckens' (MAD) wider: Stellvertreterkriege (Korea, Vietnam, Afghanistan) treiben die Kosten hoch; Rüstungskontrollverträge (SALT I 1972) bremsen kurzfristig, stoppen die Konkurrenz aber nicht dauerhaft."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Wirtschaftliche Asymmetrie & Quellenkritik",
+        "details": "Entscheidendes Urteil: Ähnlich hohe absolute Rüstungsausgaben trafen die viel kleinere sowjetische Planwirtschaft ungleich härter und führten in den 1980ern zur 'imperialen Überdehnung' (Zwang zu Gorbatschows Abrüstungskurs). Quellenkritik: Die Statistik stammt vom US-Außenministerium (sowjetische Militärausgaben mussten geschätzt werden und konnten politisch hoch angesetzt sein, um eigene Aufrüstung zu rechtfertigen)."
+      }
+    ]
+  },
+  {
+    "id": "ex19",
+    "likelihood": 80,
+    "likelihood_reason": "Klassische Q13-Transfer- und Urteilsaufgabe über Kapitel 2.3 und 2.6 hinweg.",
+    "topic": "uebergreifend",
+    "topic_label": "Übergreifende Zusammenhänge",
+    "type": "urteil_vergleich",
+    "type_label": "Übergreifender Vergleich & Urteil",
+    "max_punkte": 20,
+    "estimated_min": 18,
+    "title": "Völkerrecht, UN-Mandat & Ansehen: USA (1991–2003) vs. Russland (2008–2022)",
+    "prompt": "Vergleichen Sie den Umgang der USA (1991–2003) und Russlands unter Putin (2008–2022) mit dem Völkerrecht und den Vereinten Nationen. Beurteilen Sie, ob sich das russische Vorgehen mit Hinweis auf frühere westliche Interventionen rechtfertigen lässt.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Übergreifender roter Faden aus dem Kapitel-Überblick! Genau trennen: Wo handelten die USA mit/ohne UN-Mandat (Desert Storm vs. Kosovo/Irak)? Und worin liegt der qualitative Unterschied zu Putins Eroberungs- und Annexionskriegen (Krim 2014, Ukraine 2022, Bruch des Budapester Memorandums)?",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Umgang der USA mit UN & Völkerrecht (1991–2003)",
+        "details": "1991 Desert Storm: breite Koalition MIT UN-Mandat zur Befreiung Kuwaits -> Stärkung des Völkerrechts und US-Ansehens. Dagegen 1999 Kosovo: NATO-Einsatz OHNE UN-Mandat ('humanitäre Intervention' gegen ethnische Säuberungen) und 2003 Irakkrieg: US-Alleingang ohne UN-Mandat auf fragwürdiger Grundlage -> schwere Kritik, Völkerrechtsbruch, Ansehensverlust."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Umgang Russlands unter Putin mit UN & Völkerrecht",
+        "details": "2008 Besetzung/Anerkennung von Abchasien & Südossetien (Georgien); 2014 völkerrechtswidrige Annexion der Krim (Bruch des Budapester Memorandums von 1994); 2022 offener Großangriffskrieg gegen die souveräne Ukraine + Annexion weiterer Regionen; systematische Blockade des UN-Sicherheitsrats durch das russische Vetorecht."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Zusammenhang & Instrumentalisierung durch Putin",
+        "details": "Beide Großmächte beugten das Völkerrecht, wenn es eigenen Interessen diente, und schwächten damit die UN-Ordnung. Putin verweist strategisch auf Kosovo 1999 und Irak 2003, um westliche Doppelmoral anzuprangern und eigenes Handeln zu relativieren ('Whataboutism')."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 6,
+        "kriterium": "Differenziertes Wert- und Sachurteil",
+        "details": "Trotz berechtigter Kritik an völkerrechtswidrigen US-Einsätzen (v.a. Irak 2003) besteht ein fundamentaler qualitativer Unterschied: Die USA annektierten kein fremdes Staatsgebiet dauerhaft, um ein Imperium zu errichten, und blieben einer freien öffentlichen Kritik im Inneren ausgesetzt. Putins Politik zielt dagegen auf dauerhafte territoriale Einverleibung und Auslöschung der Souveränität eines Nachbarstaats -> US-Fehler rechtfertigen keine russischen Angriffskriege."
+      }
+    ]
+  },
+  {
+    "id": "ex20",
+    "likelihood": 79,
+    "likelihood_reason": "Direkt Buchaufgabe 4 S. 88 (Historiker Heinrich August Winkler M10 S. 91).",
+    "topic": "russland_putin",
+    "topic_label": "2.6 Russland unter Putin",
+    "type": "historiker",
+    "type_label": "Historiker- / Politikwissenschaftler-Urteil",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "„Putin, ein Ultranationalist“? Heinrich August Winkler (M10) über Putins Geschichtsbild",
+    "prompt": "Arbeiten Sie aus dem Urteil des Historikers Heinrich August Winkler (2022) heraus, wie er Putins Entwicklung zum radikalen Nationalisten begründet. Beziehen Sie dabei auch Putins Geschichtsbild und allgemeine innen- sowie außenpolitische Entwicklungen unter Putin ein.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kernaussage Heinrich August Winkler (nach M10 S. 91, März 2022)",
+    "source_text": "Winkler stellt fest, dass Putin für Russland eine eurasische Einflusszone beansprucht, in der weder westliche Mächte noch die Vereinten Nationen Mitspracherecht hätten — eine Denkweise, die er in ihrer Struktur mit dem historischen Großraum- und Einflusszonen-Anspruch früherer Ultranationalisten vergleicht. Zur Legitimation greife Putin in seinem Aufsatz vom Juli 2021 tief ins Mittelalter zurück (Taufe der 'Alten Rus' 988) und konstruiere eine 'dreieinige russische Nation' aus Russen, Ukrainern und Belarussen, wonach die Ukraine nur in 'Partnerschaft' mit Russland souverän sein könne. Mit Verweis auf Andreas Kappeler sieht Winkler darin eine Radikalisierung aus Sowjetpatriotismus, imperialem Nationalismus und Blut-und-Boden-Pathos — und warnt vor gefährlicher nationalistischer Selbstverblendung bis hin zum Atomrisiko.",
+    "teacher_hint": "Buchaufgabe 4 S. 88! Wichtig: (1) Wie instrumentalisiert Putin Geschichte ('Alte Rus', 'ur-russische Krim') zur Aberkennung ukrainischer Souveränität? (2) Kombination aus Sowjetnostalgie + zaristischem Imperialismus; (3) Kritische Reflexion von Winklers scharfem historischen Vergleich (Erkenntniswert vs. Grenzen historischer Vergleiche).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Winklers Kernargumente herausarbeiten",
+        "details": "Anspruch auf eine exklusive russische Einflusszone ohne Mitsprache von Westen/UNO; ideologische Untermauerung durch ein rückwärtsgewandtes, pseudosakrales Geschichtsbild (Aufsatz 2021 zur 'Alten Rus' / Einheit von Großrussen, Ukrainern, Belarussen); Aberkennung echter ukrainischer Eigenstaatlichkeit."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Ideologische Mischung & Radikalisierungsprozess",
+        "details": "Kappelers Diagnose: Vermischung aus Sowjetpatriotismus ('größte Katastrophe des 20. Jh.'), imperialem Nationalismus und Blut-und-Boden-Pathos. Steigerung von der Kooperation 2000 über München 2007 und die Krim-Kampagne 2014 ('ur-russische Krim') bis zur offenen Invasion 2022."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 3,
+        "kriterium": "Zusammenhang mit Atomdrohung & Opferrolle",
+        "details": "Winkler warnt vor dem Hineinsteigern in eine Opferrolle und nationalistische Verblendung, die sogar das Risiko einer nuklearen Eskalation in Kauf nehmen könnte (vgl. Putins ständiger Verweis auf das russische Atomwaffenarsenal in Text S.88)."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Kritische Bewertung von Winklers Urteil",
+        "details": "Starker analytischer Wert bei der Entlarvung von Putins Geschichtspropaganda (1991 stimmten >90% der Ukrainer für Unabhängigkeit!). Zugleich erfordert der historische Vergleich mit den 1930er-Jahren Differenzierung: Er verdeutlicht zwar die Gefahr aggressiver Einflusszonen-Ideologien, darf aber spezifische Unterschiede (z.B. nukleares Zeitalter, postsowjetischer Kontext) nicht verwischen."
+      }
+    ]
+  },
+  {
+    "id": "ex21",
+    "likelihood": 78,
+    "likelihood_reason": "Klassische Kalter-Krieg-Karikatur im Buch (M16 S. 69) zur Dynamik des Wettrüstens.",
+    "topic": "usa_kalter_krieg",
+    "topic_label": "2.1–2.2 USA nach 1945 & im Kalten Krieg",
+    "type": "karikatur",
+    "type_label": "Karikaturanalyse",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Karikaturanalyse M16: „Hilfe, ich werde verfolgt!“ (Haitzinger, 1981)",
+    "prompt": "Analysieren Sie die Karikatur „Hilfe, ich werde verfolgt!“ von Horst Haitzinger (1981) und erläutern Sie anhand dessen die innere Logik des atomaren Wettrüstens (inkl. Abschreckung, Overkill und Statusdenken) im Kalten Krieg.",
+    "media": [
+      "/static/media/karikatur_wettruesten_m16_s69.jpg"
+    ],
+    "media_caption": "M16: Horst Haitzinger, „Hilfe, ich werde verfolgt!“, 1981 (S. 69). Sprechblasen: „Hilfe, ich werde verfolgt!“ / „Hilfe, ich auch!“",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Perfekte Übung für den Rüstungswettlauf aus AB_Lösung.pdf + M18 (Jeremi Suri): Sicherheitsdilemma (Aktions-Reaktions-Spirale), Overkill-Kapazität weit über militärischen Nutzen hinaus, Atomwaffen als Statussymbol der Supermächte.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 3,
+        "kriterium": "Basisinformationen & historischer Zeitpunkt",
+        "details": "Horst Haitzinger, 1981 (Phase neuer Eskalation im Kalten Krieg: nach sowjetischem Einmarsch in Afghanistan 1979, NATO-Doppelbeschluss, Beginn von Ronald Reagans Aufrüstungskurs)."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Bildelemente beschreiben & entschlüsseln",
+        "details": "Zwei schwer bewaffnete Figuren (Symbole für USA/Westen und UdSSR/Osten bzw. deren Militärblöcke) laufen im Kreis hintereinander her — jeder verfolgt den anderen und fühlt sich gleichzeitig verfolgt ('Hilfe, ich werde verfolgt!' / 'Hilfe, ich auch!')."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Gesamtinterpretation & Sicherheitsdilemma erklären",
+        "details": "Zeigt die absurde, sich selbst verstärkende Spirale des Wettrüstens: Jede Seite rechtfertigt eigene Aufrüstung als bloße Verteidigung gegen die vermeintliche Bedrohung durch die andere Seite -> führt zu 'Mutual Assured Destruction' (MAD) und 'Overkill' (mehr Vernichtungskraft als militärisch sinnvoll; vgl. Suri M18: Atomwaffen als Statussymbol)."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Beurteilung der Karikatur",
+        "details": "Trifft die psychologische und strukturelle Logik der Rüstungsspirale sehr pointiert. Vereinfacht jedoch insofern, als sie beide Seiten völlig symmetrisch erscheinen lässt — obwohl es durchaus Phasen erfolgreicher Rüstungskontrolle (SALT, Atomwaffensperrvertrag) und unterschiedliche wirtschaftliche Tragfähigkeit gab."
+      }
+    ]
+  },
+  {
+    "id": "ex22",
+    "likelihood": 77,
+    "likelihood_reason": "Verbindet zwei Schlüsselmomente aus Kapitel 2.5 (S. 82–85) direkt mit Kapitel 2.6 (Putin).",
+    "topic": "russland_1990er",
+    "topic_label": "2.5 Russland in den 1990ern",
+    "type": "schriftquelle",
+    "type_label": "Schriftliche Primärquelle",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Verfassungskrise 1993 & Budapester Memorandum (1994): Weichenstellungen unter Jelzin",
+    "prompt": "Erläutern Sie den Kerninhalt des Budapester Memorandums (1994, M5) sowie die Bedeutung der russischen Verfassungskrise von 1993. Beurteilen Sie, inwiefern bereits die Ära Jelzin strukturelle Voraussetzungen für Entwicklungen der Putin-Ära schuf.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kerninhalt Budapester Memorandum (5. Dezember 1994, nach M5 S. 85)",
+    "source_text": "Im Budapester Memorandum verpflichteten sich die USA, Großbritannien und Russland gegenüber der Ukraine (sowie Belarus und Kasachstan), deren politische Unabhängigkeit, Souveränität und bestehenden Grenzen zu achten sowie auf Gewaltanwendung, Gewaltandrohung und wirtschaftliche Erpressung zu verzichten. Im Gegenzug verzichteten die drei postsowjetischen Staaten auf die auf ihrem Gebiet stationierten sowjetischen Atomwaffen (die Ukraine verfügte damals über das drittgrößte Nukleararsenal der Welt) und übergaben diese bis 1996 an Russland.",
+    "teacher_hint": "Wichtige Verbindung aus Buch 2.5 (S. 82–85) & Parallelkurs-Skript: (1) Innenpolitisch zementierte Jelzins gewaltsamer Beschuss des Parlaments 1993 und die neue Verfassung ein übermächtiges Präsidialsystem; (2) Außenpolitisch sicherte das Budapester Memorandum 1994 der Ukraine exakt jene Grenzen zu, die Russland 2014 und 2022 brach.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Inhalt & Tauschlogik des Budapester Memorandums (1994)",
+        "details": "Ukraine, Belarus und Kasachstan geben alle geerbten sowjetischen Atomwaffen an Russland ab und treten dem Atomwaffensperrvertrag bei -> im Gegenzug garantieren Russland, USA und UK ausdrücklich die Souveränität, Unabhängigkeit und territorialen Grenzen der Ukraine."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Verfassungskrise 1993 & neue Verfassung",
+        "details": "Machtkampf zwischen Präsident Jelzin und dem Parlament (Volksdeputiertenkongress) über die sozialen Folgen der Schocktherapie -> Jelzin löst Parlament verfassungswidrig auf und lässt das 'Weiße Haus' militärisch beschießen (183 Tote) -> neue Verfassung (Dez. 1993) stärkt die Macht des Präsidenten massiv gegenüber dem Parlament (trotz formaler Grundrechte/Rechtsstaatlichkeit)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Langfristige Bedeutung des Vertragsbruchs (2014/2022)",
+        "details": "Die russische Krim-Annexion 2014 und der Angriffskrieg 2022 brechen das Budapester Memorandum eklatant. Dies untergräbt nicht nur das Vertrauen in Russland, sondern beschädigt weltweit die Glaubwürdigkeit nuklearer Abrüstungsabkommen."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Urteil zur Kontinuität Jelzin -> Putin",
+        "details": "Obwohl Jelzin formal demokratische Grundrechte einführte, schuf er durch die Gewaltanwendung gegen das Parlament, die extrem starke Präsidialverfassung von 1993 und die soziale Verelendung der Schocktherapie genau das institutionelle und gesellschaftliche Fundament, auf dem Putin ab 2000 die Demokratie aushöhlen konnte."
+      }
+    ]
+  },
+  {
+    "id": "ex23",
+    "likelihood": 76,
+    "likelihood_reason": "Direkt Buchaufgabe 4 S. 73 zum Titelbild M1 ('Der Spiegel', 1997).",
+    "topic": "usa_nach_1990",
+    "topic_label": "2.3 USA: Weltpolitik nach 1990",
+    "type": "karikatur",
+    "type_label": "Karikaturanalyse",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Titelbildanalyse M1: „Der Spiegel“ — „USA: Die Herren der Welt“ (1997)",
+    "prompt": "Analysieren Sie das Titelbild des Nachrichtenmagazins „Der Spiegel“ vom 31. August 1997 („USA: Die Herren der Welt“) und beurteilen Sie mithilfe Ihres Fachwissens zu Kapitel 2.3, inwieweit diese Zuspitzung die weltpolitische Rolle der USA in den 1990er-Jahren und darüber hinaus trifft.",
+    "media": [
+      "/static/media/spiegel_herren_der_welt_m1_s72.jpg"
+    ],
+    "media_caption": "M1: Titelblatt „Der Spiegel“ vom 31. August 1997: „USA – Die Herren der Welt“ (S. 72).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Visuelle Symbolik der Freiheitsstatue + kritischer Doppelklang des Titels 'Herren der Welt' (Bewunderung für Stärke vs. Angst vor Überheblichkeit/Dominanz) — dann abgleichen mit Brzezinski (1997!), Desert Storm, Bosnien UND dem späteren Bruch ab Kosovo/Irak.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Formale Angaben & Bildelemente",
+        "details": "Spiegel-Titelblatt vom 31.08.1997 (Höhepunkt der unipolaren 1990er-Jahre). Bild zeigt eine übermächtige, kühl/streng blickende Freiheitsstatue mit Fackel vor blauem Hintergrund und markanter Schlagzeile 'USA – Die Herren der Welt'."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Deutung der ambivalenten Botschaft",
+        "details": "Die Freiheitsstatue steht eigentlich für Freiheit und Demokratie, doch der Titel 'Herren der Welt' klingt herrschaftlich, fast arrogant -> signalisiert europäische Bewunderung, aber auch Unbehagen über die unangefochtene globale Vormachtstellung der einzigen verbliebenen Supermacht."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Überprüfung für die 1990er-Jahre (Pro)",
+        "details": "Passt stark zu Brzezinskis Diagnose von 1997 (4-Domänen-Dominanz), dem souveränen Sieg bei Desert Storm (1991) sowie dem Bosnien-Einsatz (1995), bei dem Europa seine militärische Abhängigkeit von den USA schmerzhaft erkannte."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Relativierung & historische Grenzen (Contra)",
+        "details": "Überspitzt dennoch: Selbst in den 1990ern konnten die USA globale Konflikte nicht beliebig kontrollieren (z.B. Scheitern/Untätigkeit in Somalia/Ruanda), und nach 1999/2001 zeigte sich rasch die Grenze amerikanischer Macht (Kosovo-Kontroverse, Irak-Desaster 2003, Afghanistan-Niederlage, Aufstieg Chinas)."
+      }
+    ]
+  },
+  {
+    "id": "ex24",
+    "likelihood": 75,
+    "likelihood_reason": "Direkt Buchaufgabe 5 S. 78 — Vergleich von Gorbatschows Selbstbilanz (M10) mit historischen Fakten.",
+    "topic": "udssr_zerfall",
+    "topic_label": "2.4 Das Ende der Sowjetunion",
+    "type": "schriftquelle",
+    "type_label": "Schriftliche Primärquelle",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Gorbatschows Rücktrittsrede (25.12.1991, M10): Selbstbilanz vs. historische Realität",
+    "prompt": "Arbeiten Sie heraus, wie Michail Gorbatschow in seiner Rücktrittsrede vom 25. Dezember 1991 seine eigene Politik und die Ursachen für das Scheitern der UdSSR bewertet. Überprüfen Sie seine Selbstdarstellung kritisch anhand Ihres historischen Fachwissens.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kernaussagen aus Gorbatschows Rücktrittsrede (25.12.1991, nach M10 S. 80–81)",
+    "source_text": "Am 25. Dezember 1991 erklärt Gorbatschow seinen Rücktritt als letzter Staatspräsident der Sowjetunion. Er betont, dass seine Reformen seit 1985 historisch notwendig gewesen seien, da das Land im erstarrten Kommandosystem nicht mehr weiterleben konnte. Als bleibende Errungenschaften nennt er die Abschaffung des totalitären Systems, freie Wahlen, Pressefreiheit, die Anerkennung der Menschenrechte, das Ende des Kalten Krieges und des Wettrüstens sowie die Freiheit der Völker, ihren Weg selbst zu bestimmen. Für die Krise und den Zerfall der staatlichen Strukturen macht er vor allem den Widerstand alter, reaktionärer Kräfte (gipfelnd im Augustputsch 1991) sowie alte Gewohnheiten und Angst vor Veränderung verantwortlich.",
+    "teacher_hint": "Typische Primärquellen-Kritik: Selbstrechtfertigungs-Intention erkennen! Was stimmt (außenpolitische Entspannung, Ende Kalter Krieg, Freiheitsrechte)? Was verschweigt oder beschönigt Gorbatschow (eigene Zögerlichkeit bei Tschernobyl 1986, fehlende marktwirtschaftliche Konsequenz, militärisches Vorgehen im Baltikum 1991, Unterschätzung der Nationalitätenfrage)?",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Formale Einordnung & Gorbatschows positive Bilanz",
+        "details": "Abschiedsrede vom 25.12.1991 unmittelbar vor der formellen Auflösung der UdSSR (31.12.1991) nach Gründung der GUS. Betont historische Erfolge: Ende des Totalitarismus, Demokratisierung/Menschenrechte, Beendigung des Kalten Krieges/Wettrüstens, Verzicht auf Einmischung (Ende Breschnew-Doktrin)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 3,
+        "kriterium": "Schuldzuweisung & Rechtfertigungsstrategie",
+        "details": "Schiebt das Scheitern primär auf reaktionäre Altkommunisten (Augustputsch 1991), den verkrusteten Apparat und mentale Trägheit — klassische politische Selbstrechtfertigung mit Blick auf die eigene historische Würdigung."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Kritische Überprüfung — Was stimmt?",
+        "details": "Seine außenpolitische Leistung (Abrüstungsvertrag 1987, Afghanistan-Abzug, friedlicher Umbruch im Ostblock, Ende der Blockkonfrontation) sowie echte innenpolitische Öffnungsschritte sind historisch unbestreitbar."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Kritische Überprüfung — Was wird ausgeblendet/beschönigt?",
+        "details": "Gorbatschow verschweigt eigene Fehler und Widersprüche: zögerliches Krisenmanagement bei Tschernobyl 1986, halbherzige Wirtschaftsreformen ohne echte Marktmechanismen (Versorgungskrise), völlige Fehleinschätzung der Nationalitätenfrage (Neutatz M12) sowie den zeitweisen Einsatz sowjetischen Militärs gegen Unabhängigkeitsbewegungen im Baltikum 1990/91."
+      }
+    ]
+  },
+  {
+    "id": "ex25",
+    "likelihood": 74,
+    "likelihood_reason": "Klassische Einstiegs-Karikatur im Buch (M2 S. 55) zum Gleichgewicht des Schreckens (MAD).",
+    "topic": "usa_kalter_krieg",
+    "topic_label": "2.1–2.2 USA nach 1945 & im Kalten Krieg",
+    "type": "karikatur",
+    "type_label": "Karikaturanalyse",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "Karikaturanalyse M2 (S. 55): „Einverstanden, Herr Präsident, wir reden miteinander“ (1962)",
+    "prompt": "Analysieren Sie die Karikatur aus der britischen Zeitung „Daily Mail“ (1962) und erklären Sie, wie das Prinzip des „Gleichgewichts des Schreckens“ (MAD) sowohl das Ausbleiben eines direkten Dritten Weltkriegs als auch die Entstehung von Stellvertreterkriegen erklärt.",
+    "media": [
+      "/static/media/karikatur_mad_m2_s55.jpg"
+    ],
+    "media_caption": "M2: „Einverstanden, Herr Präsident, wir reden miteinander“, Karikatur aus der britischen Zeitung „Daily Mail“, 1962 (S. 55).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Verbindet Kubakrise, MAD ('Mutual Assured Destruction'), Bernd Stövers Begriff des 'Nicht-Friedens' und das Konzept der Stellvertreterkriege (Korea, Vietnam, Afghanistan).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Basisinformationen & Bildelemente",
+        "details": "Britische Zeitung 'Daily Mail', 1962 (Kontext Kubakrise). John F. Kennedy (USA) und Nikita Chruschtschow (UdSSR) sitzen schwitzend beim Armdrücken auf zwei Wasserstoffbomben; jeweils der Finger des Gegners schwebt über dem Auslöseknopf der Bombe unter dem eigenen Sitz."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Gesamtinterpretation: Logik von MAD",
+        "details": "Keiner kann den Knopf drücken, ohne selbst unmittelbar vernichtet zu werden ('Gleichgewicht des Schreckens' / Mutual Assured Destruction). Gerade diese gegenseitige Verwundbarkeit zwingt die Kontrahenten aus Selbsterhaltungstrieb zu Verhandlungen ('wir reden miteinander')."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Verbindung zu „Nicht-Frieden“ & Stellvertreterkriegen",
+        "details": "Verhinderte zwar einen direkten Krieg zwischen USA und UdSSR in Europa, schuf aber keinen echten Frieden, sondern einen permanenten 'Nicht-Frieden' (Bernd Stöver). Die Systemkonkurrenz verlagerte sich stattdessen in konventionelle Stellvertreterkriege in der Dritten Welt (Korea, Vietnam, Afghanistan), deren Bevölkerungen die Hauptleidtragenden waren."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Beurteilung der Darstellung",
+        "details": "Sehr eingängige und historisch treffende Visualisierung der Abschreckungslogik in der Kubakrise. Verkürzt jedoch insofern, als sie eine rationale Kontrolle unterstellt — tatsächlich drohte 1962 mehrfach ein Atomkrieg durch Fehleinschätzungen, Missverständnisse oder lokale Eskalation (weshalb 1963 der 'Heiße Draht' eingerichtet wurde)."
+      }
+    ]
+  },
+  {
+    "id": "ex26",
+    "likelihood": 72,
+    "likelihood_reason": "Direkt Buchaufgabe 4 S. 59 zur Weltkarte der Blockbildung (M7 S. 61).",
+    "topic": "usa_kalter_krieg",
+    "topic_label": "2.1–2.2 USA nach 1945 & im Kalten Krieg",
+    "type": "statistik_karte",
+    "type_label": "Statistik- & Kartenanalyse",
+    "max_punkte": 14,
+    "estimated_min": 12,
+    "title": "Kartenanalyse M7 (S. 61): Die militärische Blockbildung im Ost-West-Konflikt",
+    "prompt": "Werten Sie die Weltkarte M7 (S. 61) zur militärischen Blockbildung im Ost-West-Konflikt aus und erläutern Sie, wie sich darin die US-amerikanische Containment-Politik sowie der globale Charakter der bipolaren Weltordnung widerspiegeln.",
+    "media": [
+      "/static/media/karte_blockbildung_m7_s61.jpg"
+    ],
+    "media_caption": "M7: Die militärische Blockbildung im Ost-West-Konflikt (S. 61).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Beachte die Weltprojektion über den Nordpol! Sie macht sofort sichtbar, wie die USA durch NATO (1949), bilaterale Stützpunkte und Pazifik-/Asien-Bündnisse einen weltweiten 'Eindämmungsgürtel' rund um den eurasischen Sowjetblock (Warschauer Pakt 1955 + China) zogen.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Kartenbeschreibung & besondere Perspektive",
+        "details": "Weltkarte (Nordpol-zentrierte Projektion!) zeigt zwei globale Machtblöcke: Blau = USA + NATO (ab 1949/später erweitert) + verbündete Staaten in Lateinamerika, Nahost, Asien/Pazifik + US-Stützpunkte; Rot = Sowjetunion + Warschauer Pakt (1955) + kommunistische Staaten in Asien (VR China, Nordkorea, Nordvietnam) sowie sowjetische Stützpunkte."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Verknüpfung mit Containment & Blockbildung",
+        "details": "Die Karte visualisiert die konsequente Umsetzung der Truman-Doktrin und Containment-Politik: Ein weltweiter Ring aus Militärbündnissen (NATO 1949) und US-Stützpunkten umschließt die Sowjetunion und ihren Einflussbereich; die UdSSR kontert mit Satellitenstaaten und dem Warschauer Pakt (1955)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 3,
+        "kriterium": "Globalisierung des Konflikts & zentrale Konfliktlinien",
+        "details": "Zeigt, dass der Ost-West-Konflikt kein bloß europäischer Streit war, sondern eine globale bipolare Ordnung schuf (Europa/Deutschland als direkte Nahtstelle; Asien/Pazifik und später Kuba als Brennpunkte)."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 2,
+        "kriterium": "Grenzen der Kartendarstellung",
+        "details": "Eine statische Block-Karte glättet interne Spannungen (z.B. späterer Bruch zwischen UdSSR und China, Blockfreie Staaten) und bildet die zeitliche Dynamik der Bündnisse nur grob ab."
+      }
+    ]
+  },
+  {
+    "id": "ex27",
+    "likelihood": 70,
+    "likelihood_reason": "Große AFB-III-Synthese über die gesamte Epoche 1989/91 bis heute (Kapitel 2.3–2.6).",
+    "topic": "uebergreifend",
+    "topic_label": "Übergreifende Zusammenhänge",
+    "type": "urteil_vergleich",
+    "type_label": "Übergreifender Vergleich & Urteil",
+    "max_punkte": 20,
+    "estimated_min": 18,
+    "title": "War der Kalte Krieg wirklich „gewonnen“? Weltordnung 1990 vs. heute",
+    "prompt": "1990 verkündete US-Präsident George H. W. Bush das Ziel einer dauerhaft von Frieden, Wohlstand und Demokratie geprägten Weltordnung. Beurteilen Sie anhand der historischen Entwicklungen in den USA und Russland seit 1990, warum sich diese Hoffnung nicht erfüllte.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Perfekte Prüfungsfrage für den großen Überblick (Darstellungstexte-Empfehlung von Nicole Lenthe!): Alle drei Säulen verbinden — (1) US-Überdehnung & Glaubwürdigkeitskrise nach 1999/2001, (2) gescheiterte Transformation in Russland (1990er) -> Putin-Autokratie & Imperialismus, (3) Rückkehr einer neuen Blockkonfrontation & Aufstieg Chinas.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Ausgangserwartung 1990/91 präzise einordnen",
+        "details": "Zusammenbruch des Ostblocks (1989/90) und der UdSSR (1991) beendete die bipolare Weltordnung; USA blieben als einzige globale Supermacht (Brzezinski) zurück -> westlicher Optimismus einer friedlichen, demokratisch-marktwirtschaftlichen Weltordnung (z.B. bestätigt durch Desert Storm 1991)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Faktor 1: Erosion der US-Führungsrolle & Konflikte der 1990er/2000er",
+        "details": "Neue ethnische Kriege auf dem Balkan (Jugoslawien/Bosnien/Kosovo ohne UN-Mandat); Zäsur 11.09.2001 -> Krieg gegen den Terror, völkerrechtswidriger Irakkrieg 2003, Abu Ghraib, gescheitertes Nation Building in Afghanistan -> weltweiter Vertrauens- und Autoritätsverlust der USA."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 6,
+        "kriterium": "Faktor 2: Gescheiterte Transformation & russischer Revanchismus",
+        "details": "Jelzins Schocktherapie führte zu Oligarchie, Armut und Demokratie-Verdruss; unter Putin folgte der Umbau zur Autokratie/Oligarchie und eine schrittweise Abkehr vom Westen (München 2007, Georgien 2008, Krim 2014, Ukraine-Angriffskrieg 2022) mit dem Ziel, den Statusverlust von 1991 rückgängig zu machen."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Differenziertes Gesamturteil",
+        "details": "Der Kalte Krieg endete zwar mit dem Untergang der UdSSR und brachte vielen osteuropäischen Staaten Freiheit (EU-/NATO-Integration), aber NICHT mit einem dauerhaften 'Ende der Geschichte': Statt einer stabilen unipolaren Friedensordnung entstand eine neue Blockkonfrontation mit Russland (und wachsender Systemrivalität mit China)."
+      }
+    ]
+  },
+  {
+    "id": "ex28",
+    "likelihood": 58,
+    "likelihood_reason": "Kontext-Vergleich (China war nicht im Unterricht, aber idealer Transfer zu Gorbatschow & Jelzin!).",
+    "topic": "uebergreifend",
+    "topic_label": "Übergreifende Zusammenhänge",
+    "type": "urteil_vergleich",
+    "type_label": "Übergreifender Vergleich & Urteil",
+    "max_punkte": 18,
+    "estimated_min": 16,
+    "title": "[Kontext-Vergleich] Drei Wege aus dem Kommunismus: Gorbatschow vs. Jelzin vs. Deng Xiaoping",
+    "prompt": "Vergleichen Sie die wirtschaftlichen und politischen Transformationsstrategien Michail Gorbatschows (UdSSR), Boris Jelzins (Russland) und Deng Xiaopings (VR China). Erklären Sie, warum China wirtschaftlich zur Weltmacht aufstieg und die KPCh an der Macht blieb, während die UdSSR zerfiel und Russland in den 1990er-Jahren in soziales Chaos stürzte.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Hinweis: Kontext-Aufgabe (China-Materialien Scan China 1–4)",
+    "source_text": "China wurde im Unterricht wegen Krankheit der Lehrerin nicht besprochen, könnte aber als Kontext oder Vergleichsperspektive hilfreich sein. Fokus liegt auf dem Strukturvergleich der drei Reformmodelle.",
+    "teacher_hint": "Der ultimative Strukturvergleich: Gorbatschow = gleichzeitige politische (Glasnost) + halbherzige wirtschaftliche Öffnung -> Kontrollverlust & Zerfall. Jelzin = radikale wirtschaftliche Schocktherapie über Nacht -> Oligarchie & Chaos. Deng = schrittweise, experimentelle Wirtschaftsöffnung (Landwirtschaft, Sonderwirtschaftszonen) bei NULL politischer Liberalisierung (Tian'anmen 1989) -> Wirtschaftswunder unter KPCh-Diktatur.",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Gorbatschows Modell (UdSSR, ab 1985)",
+        "details": "Gleichzeitige politische Öffnung (Glasnost) und inkonsequente wirtschaftliche Umgestaltung (Perestroika ohne echte Marktpreise/Privateigentum) -> Verlust der Parteikontrolle, Aufbrechen von Nationalitätenkonflikten, Zerfall 1991."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Jelzins Modell (Russland, ab 1992)",
+        "details": "Radikale 'Schocktherapie' (sofortige Preisliberalisierung & Massenprivatisierung) ohne Kapital in der Bevölkerung und ohne starke Institutionen -> Oligarchien, Hyperinflation, Massenarbeitslosigkeit, Demokratieverlust."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 5,
+        "kriterium": "Deng Xiaopings Modell (China, ab 1978)",
+        "details": "'Reform und Öffnung' / 'Sozialismus chinesischer Prägung': schrittweiser, experimenteller Übergang zur Marktwirtschaft (zuerst Landwirtschaft, Pilotprojekte & Sonderwirtschaftszonen wie Shenzhen, Joint Ventures, kontrollierter Erhalt von Staatsbetrieben), gekoppelt an strikte Verteidigung des politischen Machtmonopols der KPCh (gewaltsame Niederschlagung der Proteste 1989 auf dem Tian'anmen-Platz)."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 5,
+        "kriterium": "Vergleichende Bewertung (Erfolg vs. Preis)",
+        "details": "Dengs schrittweises Vorgehen verhinderte den abrupten Kollaps und hob Hunderte Millionen Menschen aus extremer Armut; der Preis dafür war jedoch die brutale Verweigerung von Demokratie, Menschenrechten ('fünfte Modernisierung'), starke soziale Ungleichheit und massive Umweltzerstörung."
+      }
+    ]
+  },
+  {
+    "id": "ex29",
+    "likelihood": 52,
+    "likelihood_reason": "Kontext-Thema China (nicht im Unterricht behandelt, Scan China 1 & 4).",
+    "topic": "china_kontext",
+    "topic_label": "2.7 China bis 2001 (Kontext)",
+    "type": "historiker",
+    "type_label": "Historiker- / Politikwissenschaftler-Urteil",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "[Kontext] Deng Xiaoping: „Reformer und Reaktionär“ (Heilmann, M15) — Reform vs. Repression",
+    "prompt": "Erläutern Sie, weshalb der Politikwissenschaftler Sebastian Heilmann Deng Xiaoping als „Reformer und Reaktionär“ bezeichnet. Stellen Sie dabei den Zusammenhang zwischen den wirtschaftlichen Reformen seit 1978 („Vier Modernisierungen“) und der gewaltsamen Niederschlagung der Proteste auf dem Tian'anmen-Platz (1989) heraus.",
+    "media": [],
+    "media_caption": "",
+    "source_title": "Kernaussage Sebastian Heilmann (nach M15, Scan China 4, 2012)",
+    "source_text": "Heilmann beschreibt Deng Xiaoping als autoritären Pragmatiker, der ideologische Dogmen der Planwirtschaft verwarf und China über schrittweise Pilotprojekte (z.B. Sonderwirtschaftszonen) erfolgreich wirtschaftlich modernisierte ('von oben' durch Infrastruktur/Bildung und 'von unten' durch unternehmerische Anreize), wodurch eine breite Mittelschicht entstand und über 200 Millionen Menschen aus bitterer Armut befreit wurden. Zugleich habe sich Deng als überzeugter 'Parteisoldat' strikt jeder Öffnung des politischen Systems widersetzt und 1989 skrupellos Panzer gegen die Demonstrierenden auf dem Tian'anmen-Platz eingesetzt, um das Machtmonopol der KPCh zu sichern.",
+    "teacher_hint": "Kontext-Aufgabe (Scan China 1–4): Wichtiges Gegensatzpaar 'Vier Modernisierungen' (Wirtschaft/Tech/Militär) vs. verbotene 'fünfte Modernisierung' (Demokratie, Wei Jingsheng M7) + Spannungsverhältnis von Reform und politischer Repression (Leitfrage S. 92!).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Deng als „Reformer“ (ab 1978)",
+        "details": "Abkehr von Maos Planwirtschaft/Kollektivierung; 'Reform und Öffnung' / 'Vier Modernisierungen' (Landwirtschaft, Industrie, Technologie, Militär); Auflösung der Kollektive, Privatbetriebe, Sonderwirtschaftszonen (z.B. Shenzhen 1980), Joint Ventures, pragmatisches Testen in Pilotprojekten."
+      },
+      {
+        "afb": "AFB I",
+        "max_punkte": 4,
+        "kriterium": "Deng als „Reaktionär“ (politische Repression)",
+        "details": "Kompromissloses Festhalten am Machtmonopol der KPCh; Verfolgung von Bürgerrechtlern (z.B. Wei Jingsheng, der 1978 Demokratie als 'fünfte Modernisierung' forderte); militärische Niederschlagung der Tian'anmen-Proteste in der Nacht vom 3./4. Juni 1989 (300 bis 3.000 Tote, bis heute tabuisiert)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Ursachen der Proteste von 1989 erklären",
+        "details": "Die Reformen weckten Erwartungen an politische Freiheit und brachten zugleich soziale Schattenseiten hervor: Ende der 'eisernen Reisschale' (soziale Absicherung), Korruption in der Partei, steigende Ungleichheit und hohe Inflation nach Preisliberalisierung -> Studierende und Arbeiter forderten Demokratie, Pressefreiheit und Korruptionsbekämpfung."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Zwiespältige historische Bilanz ziehen",
+        "details": "Treffendes Urteil im Sinne Heilmanns: Beispielloser wirtschaftlicher Aufstieg und Armutsbekämpfung einerseits — dauerhafte Etablierung einer modernen autoritären Einparteiendiktatur ohne Menschenrechte und politische Freiheit andererseits."
+      }
+    ]
+  },
+  {
+    "id": "ex30",
+    "likelihood": 45,
+    "likelihood_reason": "Kontext-Statistik China (nicht im Unterricht besprochen, Scan China 2 & 3).",
+    "topic": "china_kontext",
+    "topic_label": "2.7 China bis 2001 (Kontext)",
+    "type": "statistik_karte",
+    "type_label": "Statistik- & Kartenanalyse",
+    "max_punkte": 16,
+    "estimated_min": 14,
+    "title": "[Kontext] Statistikanalyse China (M3, M5, M12): Aufstieg zur Wirtschaftsmacht 1980–2020",
+    "prompt": "Werten Sie die drei Grafiken/Tabellen (M3 Ausländische Investitionen, M5 Anteile am weltweiten BIP und M12 Armutsbekämpfung) zur Entwicklung Chinas aus. Beurteilen Sie anschließend anhand weiterer gesellschaftlicher Faktoren, inwiefern man die 1990er-Jahre in China als „Jahrzehnt voller Erfolge“ bezeichnen kann.",
+    "media": [
+      "/static/media/statistik_china_m3_m5_m12.jpg"
+    ],
+    "media_caption": "Links: M3 Ausländische Investitionen in China 1980–2000; Mitte: M5 Anteile Chinas, der USA und Russlands am Welt-BIP 1980–2020; Rechts: M12 Armut in China 1981 vs. 2004 (Scan China 2 & 3).",
+    "source_title": "",
+    "source_text": "",
+    "teacher_hint": "Kontext-Übung aus Scan China 2 & 3 (Leitfrage: 'Die 1990er-Jahre: Ein Jahrzehnt voller Erfolge?'). Tolle Übung für Statistik + Pro/Contra-Urteil (Armutsrückgang & WTO-Beitritt 2001 vs. Wanderarbeiter-Ausbeutung, Stadt-Land-Kluft, Umweltzerstörung, fehlende politische Freiheit).",
+    "erwartungshorizont": [
+      {
+        "afb": "AFB I",
+        "max_punkte": 5,
+        "kriterium": "Präzise Auswertung aller drei Statistiken",
+        "details": "M3: Ausländische Direktinvestitionen steigen bis 1990 langsam und explodieren ab 1992 auf über 40 Mrd. USD. M5: Chinas Anteil am Welt-BIP steigt steil von ~2% (1980) auf ~18% (2020) und überholt sogar die USA (~15%), während Russland dauerhaft auf niedrigem Niveau (~2–3%) stagniert. M12: Extreme Armut (<1 USD/Tag) sinkt in China von 65% bzw. 652 Mio. (1981) auf 10% bzw. 135 Mio. (2004)."
+      },
+      {
+        "afb": "AFB II",
+        "max_punkte": 4,
+        "kriterium": "Wirtschaftspolitische Hintergründe der 1990er-Jahre",
+        "details": "Ausweitung der Reformen ab 1992 (Deng/Jiang Zemin), Börse Shanghai (1990), Währungsabwertung (1994 -> billige Exporte), Lockerung der Land-Stadt-Migration (günstige Arbeitskräfte in den Küstenstädten), Integration in die Weltwirtschaft bis zum WTO-Beitritt 2001."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 4,
+        "kriterium": "Kehrseite / soziale & ökologische Kosten benennen",
+        "details": "Massiv wachsende soziale Ungleichheit (reiche Küstenstädte vs. armes Hinterland), Ausbeutung von Millionen Wanderarbeitern ohne ausreichende soziale Absicherung (Entlassungen aus Staatsbetrieben), enorme Umweltverschmutzung sowie anhaltende politische Unfreiheit/Nationalismus-Kampagne der KPCh."
+      },
+      {
+        "afb": "AFB III",
+        "max_punkte": 3,
+        "kriterium": "Abgewogenes Gesamturteil & Statistik-Kritik",
+        "details": "Makroökonomisch und bei der Bekämpfung extremer Armut tatsächlich ein gewaltiger Erfolg — gesamtgesellschaftlich jedoch stark ambivalent, da die Zahlen ökologische Schäden, Arbeitsbedingungen und Menschenrechtsdefizite ausblenden."
+      }
+    ]
+  }
+]

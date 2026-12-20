@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geschichte Q13 · Klausur-Trainer (Neon Audio &amp; Text)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <div class="app-shell">
+    <!-- ==================== LEFT ARCHIVE RAIL ==================== -->
+    <aside class="sidebar" id="sidebar">
+      <div class="masthead">
+        <div class="masthead-eyebrow">
+          <span>Q13 · KURZTEST &amp; KLAUSUR</span>
+          <span id="exCountBadge">30 Aufgaben</span>
+        </div>
+        <h1>Geschichte-Trainer</h1>
+        <p class="masthead-sub">USA, UdSSR, Russland &amp; China · Erwartungshorizont-Check mit T3 Neon</p>
+
+        <div class="progress-strip">
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-fill" id="progressBar"></div>
+          </div>
+          <span class="progress-stat" id="progressStat">0/30 · Ø – NP</span>
+        </div>
+      </div>
+
+      <div class="sidebar-controls">
+        <div>
+          <div class="control-label">
+            <span>Sortierung / Gruppierung</span>
+            <span id="groupModeHint">Standard: Wahrscheinlichkeit</span>
+          </div>
+          <div class="segmented" id="groupControl">
+            <button type="button" data-group="none" class="active" title="Ungruppiert, streng nach Klausur-Wahrscheinlichkeit">Priorität</button>
+            <button type="button" data-group="topic" title="Optional nach Kapitel/Thema gruppieren">Thema</button>
+            <button type="button" data-group="type" title="Optional nach Aufgabentyp gruppieren">Aufgabentyp</button>
+          </div>
+        </div>
+
+        <div class="filter-row">
+          <input type="search" id="searchInput" class="search-input" placeholder="Aufgabe, Begriff, Quelle suchen…" />
+          <button type="button" id="onlyOpenBtn" class="chip-toggle" title="Nur noch unbearbeitete Aufgaben zeigen">Offen</button>
+          <button type="button" id="hideChinaBtn" class="chip-toggle" title="Kontext-Aufgaben zu China ausblenden">Ohne China</button>
+        </div>
+      </div>
+
+      <div class="exercise-list" id="exerciseList"></div>
+    </aside>
+
+    <!-- ==================== RIGHT DOSSIER DESK ==================== -->
+    <main class="main-pane">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn">☰ Aufgaben</button>
+          <button type="button" class="lan-badge" id="lanBadge" style="cursor:pointer;" title="Backend-Verbindung konfigurieren">
+            <span class="lan-dot" id="lanDot"></span>
+            <span id="lanLabel">Verbinde mit T3 Neon…</span>
+          </button>
+        </div>
+
+        <div class="topbar-right">
+          <label style="font-size:12px;color:var(--ink-muted);font-weight:600;" for="thoughtSelect">Tiefe:</label>
+          <select id="thoughtSelect" class="select-pill" title="Denktiefe von Gemini Neon">
+            <option value="low">Schnell (Low)</option>
+            <option value="medium" selected>Ausgewogen (Medium)</option>
+            <option value="high">Gründlich (High)</option>
+          </select>
+          <button type="button" class="ghost-btn" id="resetThreadBtn" title="Frischen T3-Korrektur-Thread starten">Neuer Neon-Thread</button>
+        </div>
+      </header>
+
+      <div class="dossier-wrap" id="dossierWrap">
+        <!-- Populated dynamically -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Zoom Lightbox for Caricatures / Maps / Statistics -->
+  <div class="lightbox" id="lightbox">
+    <img id="lightboxImg" alt="Vergrößerte Quelle" />
+  </div>
+
+  <!-- Backend Connection Modal (for GitHub Pages -> Local Neon Tunnel) -->
+  <div class="lightbox" id="connModal" style="cursor:default;">
+    <div class="dossier-card" style="max-width:480px;width:100%;cursor:default;" onclick="event.stopPropagation()">
+      <h3 style="margin:0 0 8px;font-family:var(--font-display);font-size:21px;">T3 Neon Backend-Verbindung</h3>
+      <p style="margin:0 0 14px;font-size:13px;color:var(--ink-muted);line-height:1.45;">
+        Das Frontend läuft über HTTPS auf GitHub Pages. Für die Live-Korrektur und geschützte Quellenbilder verbindet es sich mit deinem lokalen T3-Neon-Server (über den Cloudflare-Tunnel).
+      </p>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <label style="font-size:12px;font-weight:700;">Backend-URL (z.B. https://….trycloudflare.com)
+          <input type="url" id="connApiInput" class="search-input" style="width:100%;margin-top:4px;" placeholder="https://..." />
+        </label>
+        <label style="font-size:12px;font-weight:700;">Zugangsschlüssel (API-Key)
+          <input type="password" id="connKeyInput" class="search-input" style="width:100%;margin-top:4px;" placeholder="Schlüssel aus dem Link" />
+        </label>
+        <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:6px;">
+          <button type="button" class="ghost-btn" id="connCancelBtn">Schließen</button>
+          <button type="button" class="primary-btn" id="connSaveBtn">Speichern &amp; neu verbinden</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
