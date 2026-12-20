@@ -2,113 +2,168 @@
 <html lang="de">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Geschichte Q13 · Klausur-Trainer (Neon Audio &amp; Text)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f2f3ef" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#121518" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Geschichte Q13 · Klausur-Trainer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-sidebar" viewBox="0 0 20 20"><rect x="2.5" y="3.5" width="15" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 3.8v12.4" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="i-search" viewBox="0 0 20 20"><circle cx="9" cy="9" r="5.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m13 13 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+      <symbol id="i-close" viewBox="0 0 20 20"><path d="m5.5 5.5 9 9m0-9-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+      <symbol id="i-chev-l" viewBox="0 0 20 20"><path d="m12 5-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-chev-r" viewBox="0 0 20 20"><path d="m8 5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-chev-d" viewBox="0 0 20 20"><path d="m5.5 8 4.5 4.5L14.5 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-play" viewBox="0 0 20 20"><path d="M6.5 4.6v10.8a.8.8 0 0 0 1.2.7l8.6-5.4a.8.8 0 0 0 0-1.4L7.7 3.9a.8.8 0 0 0-1.2.7Z" fill="currentColor"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 20 20"><rect x="5.5" y="4" width="3.2" height="12" rx="1" fill="currentColor"/><rect x="11.3" y="4" width="3.2" height="12" rx="1" fill="currentColor"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 20 20"><rect x="7.25" y="2.75" width="5.5" height="9.5" rx="2.75" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.75 9.5a5.25 5.25 0 0 0 10.5 0M10 14.75v2.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-pen" viewBox="0 0 20 20"><path d="M13.6 3.6a1.9 1.9 0 0 1 2.8 2.8l-8.7 8.7-3.6.8.8-3.6 8.7-8.7Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 20 20"><path d="M10 13V4m0 0L6.5 7.5M10 4l3.5 3.5M4 13.5v1A1.5 1.5 0 0 0 5.5 16h9a1.5 1.5 0 0 0 1.5-1.5v-1" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 20 20"><path d="M15.5 9.5a5.5 5.5 0 1 1-1.7-4M16 3.5v3.5h-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-zoom" viewBox="0 0 20 20"><path d="M12 3.5h4.5V8M8 16.5H3.5V12M16.5 3.5 11.5 8.5M3.5 16.5l5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 20 20"><path d="m5 10.5 3.2 3.2L15 6.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-half" viewBox="0 0 20 20"><circle cx="10" cy="10" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 4.5a5.5 5.5 0 0 1 0 11Z" fill="currentColor"/></symbol>
+      <symbol id="i-x" viewBox="0 0 20 20"><path d="m6.5 6.5 7 7m0-7-7 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+      <symbol id="i-stopwatch" viewBox="0 0 20 20"><circle cx="10" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 11V8M8 2.75h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+      <symbol id="i-bulb" viewBox="0 0 20 20"><path d="M7.5 14.5h5M8 17h4M10 3a5 5 0 0 0-3 9c.6.5 1 1.2 1 2h4c0-.8.4-1.5 1-2a5 5 0 0 0-3-9Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-list" viewBox="0 0 20 20"><path d="M8 5.5h8M8 10h8M8 14.5h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="4.5" cy="5.5" r="1" fill="currentColor"/><circle cx="4.5" cy="10" r="1" fill="currentColor"/><circle cx="4.5" cy="14.5" r="1" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+
   <div class="drawer-overlay" id="drawerOverlay"></div>
 
-  <div class="app-shell">
-    <!-- ==================== LEFT ARCHIVE RAIL ==================== -->
-    <aside class="sidebar" id="sidebar">
-      <div class="masthead">
-        <div class="masthead-eyebrow">
-          <span>Q13 · KURZTEST &amp; KLAUSUR</span>
-          <span id="exCountBadge">30 Aufgaben</span>
-        </div>
-        <h1>Geschichte-Trainer</h1>
-        <p class="masthead-sub">USA, UdSSR, Russland &amp; China · Erwartungshorizont-Check mit T3 Neon</p>
-
-        <div class="progress-strip">
-          <div class="progress-bar-wrap">
-            <div class="progress-bar-fill" id="progressBar"></div>
+  <div class="app-shell" id="appShell">
+    <!-- ==================== Aufgaben-Index ==================== -->
+    <aside class="sidebar" id="sidebar" aria-label="Aufgaben">
+      <div class="sidebar-inner">
+        <header class="masthead">
+          <div class="masthead-row">
+            <div>
+              <h1>Geschichte Q13</h1>
+              <p class="masthead-sub">Klausur-Trainer · <span id="exCountBadge">30 Aufgaben</span></p>
+            </div>
+            <button type="button" class="icon-btn" id="sidebarCloseBtn" aria-label="Aufgabenliste ausblenden" title="Aufgabenliste ausblenden">
+              <svg class="ico"><use href="#i-sidebar"/></svg>
+            </button>
           </div>
-          <span class="progress-stat" id="progressStat">0/30 · Ø – NP</span>
+
+          <div class="progress-strip">
+            <div class="progress-track"><div class="progress-fill" id="progressBar"></div></div>
+            <span class="progress-stat" id="progressStat">0 von 30 bearbeitet</span>
+          </div>
+        </header>
+
+        <div class="sidebar-controls">
+          <label class="search-field">
+            <svg class="ico"><use href="#i-search"/></svg>
+            <input type="search" id="searchInput" placeholder="Suchen: Begriff, Quelle, Thema" autocomplete="off" />
+          </label>
+
+          <div class="filter-row">
+            <button type="button" id="onlyOpenBtn" class="toggle-chip" aria-pressed="false" title="Nur unbearbeitete Aufgaben zeigen">Offen</button>
+            <button type="button" id="hideChinaBtn" class="toggle-chip" aria-pressed="false" title="Kontext-Aufgaben zu China ausblenden">Ohne China</button>
+            <label class="group-select" title="Liste optional gruppieren">
+              <select id="groupSelect" aria-label="Gruppierung">
+                <option value="none" selected>Nach Priorität</option>
+                <option value="topic">Nach Thema</option>
+                <option value="type">Nach Aufgabentyp</option>
+              </select>
+              <svg class="ico ico-sm"><use href="#i-chev-d"/></svg>
+            </label>
+          </div>
         </div>
+
+        <nav class="exercise-list" id="exerciseList"></nav>
       </div>
-
-      <div class="sidebar-controls">
-        <div>
-          <div class="control-label">
-            <span>Sortierung / Gruppierung</span>
-            <span id="groupModeHint">Standard: Wahrscheinlichkeit</span>
-          </div>
-          <div class="segmented" id="groupControl">
-            <button type="button" data-group="none" class="active" title="Ungruppiert, streng nach Klausur-Wahrscheinlichkeit">Priorität</button>
-            <button type="button" data-group="topic" title="Optional nach Kapitel/Thema gruppieren">Thema</button>
-            <button type="button" data-group="type" title="Optional nach Aufgabentyp gruppieren">Aufgabentyp</button>
-          </div>
-        </div>
-
-        <div class="filter-row">
-          <input type="search" id="searchInput" class="search-input" placeholder="Aufgabe, Begriff, Quelle suchen…" />
-          <button type="button" id="onlyOpenBtn" class="chip-toggle" title="Nur noch unbearbeitete Aufgaben zeigen">Offen</button>
-          <button type="button" id="hideChinaBtn" class="chip-toggle" title="Kontext-Aufgaben zu China ausblenden">Ohne China</button>
-        </div>
-      </div>
-
-      <div class="exercise-list" id="exerciseList"></div>
     </aside>
 
-    <!-- ==================== RIGHT DOSSIER DESK ==================== -->
+    <!-- ==================== Arbeitsfläche ==================== -->
     <main class="main-pane">
       <header class="topbar">
-        <div class="topbar-left">
-          <button type="button" class="mobile-menu-btn" id="mobileMenuBtn">☰ Aufgaben</button>
-          <button type="button" class="lan-badge" id="lanBadge" style="cursor:pointer;" title="Backend-Verbindung konfigurieren">
-            <span class="lan-dot" id="lanDot"></span>
-            <span id="lanLabel">Verbinde mit T3 Neon…</span>
-          </button>
-        </div>
-
-        <div class="topbar-right">
-          <label style="font-size:12px;color:var(--ink-muted);font-weight:600;" for="thoughtSelect">Tiefe:</label>
-          <select id="thoughtSelect" class="select-pill" title="Denktiefe von Gemini Neon">
-            <option value="low">Schnell (Low)</option>
-            <option value="medium" selected>Ausgewogen (Medium)</option>
-            <option value="high">Gründlich (High)</option>
-          </select>
-          <button type="button" class="ghost-btn" id="resetThreadBtn" title="Frischen T3-Korrektur-Thread starten">Neuer Neon-Thread</button>
-        </div>
+        <button type="button" class="icon-btn" id="mobileMenuBtn" aria-label="Aufgabenliste ein- oder ausblenden" title="Aufgabenliste">
+          <svg class="ico"><use href="#i-sidebar"/></svg>
+        </button>
+        <span class="topbar-title" id="topbarTitle"></span>
+        <button type="button" class="conn-badge" id="lanBadge" data-state="connecting" title="Verbindung und Einstellungen">
+          <span class="conn-dot" id="lanDot"></span>
+          <span class="conn-label" id="lanLabel">Verbinde…</span>
+        </button>
       </header>
 
       <div class="dossier-wrap" id="dossierWrap">
-        <!-- Populated dynamically -->
+        <div class="sheet sheet-empty">Aufgaben werden geladen…</div>
       </div>
     </main>
   </div>
 
-  <!-- Zoom Lightbox for Caricatures / Maps / Statistics -->
-  <div class="lightbox" id="lightbox">
-    <img id="lightboxImg" alt="Vergrößerte Quelle" />
+  <!-- Vollbild-Ansicht für Karikaturen, Karten, Statistiken -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Quelle vergrößert">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Schließen"><svg class="ico"><use href="#i-close"/></svg></button>
+    <div class="lightbox-stage" id="lightboxStage">
+      <img id="lightboxImg" alt="Vergrößerte Quelle" />
+    </div>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
   </div>
 
-  <!-- Backend Connection Modal (for GitHub Pages -> Local Neon Tunnel) -->
-  <div class="lightbox" id="connModal" style="cursor:default;">
-    <div class="dossier-card" style="max-width:480px;width:100%;cursor:default;" onclick="event.stopPropagation()">
-      <h3 style="margin:0 0 8px;font-family:var(--font-display);font-size:21px;">T3 Neon Backend-Verbindung</h3>
-      <p style="margin:0 0 14px;font-size:13px;color:var(--ink-muted);line-height:1.45;">
-        Das Frontend läuft über HTTPS auf GitHub Pages. Für die Live-Korrektur und geschützte Quellenbilder verbindet es sich mit deinem lokalen T3-Neon-Server (über den Cloudflare-Tunnel).
-      </p>
-      <div style="display:flex;flex-direction:column;gap:10px;">
-        <label style="font-size:12px;font-weight:700;">Backend-URL (z.B. https://….trycloudflare.com)
-          <input type="url" id="connApiInput" class="search-input" style="width:100%;margin-top:4px;" placeholder="https://..." />
-        </label>
-        <label style="font-size:12px;font-weight:700;">Zugangsschlüssel (API-Key)
-          <input type="password" id="connKeyInput" class="search-input" style="width:100%;margin-top:4px;" placeholder="Schlüssel aus dem Link" />
-        </label>
-        <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:6px;">
-          <button type="button" class="ghost-btn" id="connCancelBtn">Schließen</button>
-          <button type="button" class="primary-btn" id="connSaveBtn">Speichern &amp; neu verbinden</button>
-        </div>
+  <!-- Einstellungen: Korrektur + Backend-Verbindung (GitHub Pages → lokaler Neon-Tunnel) -->
+  <div class="modal" id="connModal" role="dialog" aria-modal="true" aria-labelledby="connTitle">
+    <div class="modal-panel" id="connPanel">
+      <div class="modal-head">
+        <h3 id="connTitle">Einstellungen</h3>
+        <button type="button" class="icon-btn" id="connCancelBtn" aria-label="Schließen"><svg class="ico"><use href="#i-close"/></svg></button>
       </div>
+
+      <section class="modal-section">
+        <h4>Korrektur</h4>
+        <div class="setting-row">
+          <div>
+            <div class="setting-name">Gründlichkeit</div>
+            <div class="setting-help">Gründlich dauert länger, prüft aber genauer.</div>
+          </div>
+          <label class="select-wrap">
+            <select id="thoughtSelect">
+              <option value="low">Schnell</option>
+              <option value="medium" selected>Ausgewogen</option>
+              <option value="high">Gründlich</option>
+            </select>
+            <svg class="ico ico-sm"><use href="#i-chev-d"/></svg>
+          </label>
+        </div>
+        <div class="setting-row">
+          <div>
+            <div class="setting-name">Neon-Gesprächsverlauf</div>
+            <div class="setting-help">Startet die Korrektur ohne Kontext früherer Antworten.</div>
+          </div>
+          <button type="button" class="quiet-btn" id="resetThreadBtn">Neuer Neon-Thread</button>
+        </div>
+      </section>
+
+      <section class="modal-section">
+        <h4>Verbindung</h4>
+        <p class="modal-status" id="connStatusLine"></p>
+        <label class="field">
+          <span>Backend-URL</span>
+          <input type="url" id="connApiInput" placeholder="https://….trycloudflare.com" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span>Zugangsschlüssel</span>
+          <input type="password" id="connKeyInput" placeholder="Schlüssel aus dem Link" autocomplete="off" />
+        </label>
+        <div class="modal-actions">
+          <button type="button" class="primary-btn" id="connSaveBtn">Speichern und verbinden</button>
+        </div>
+      </section>
     </div>
   </div>
 
-  <script src="./app.js?v=3"></script>
+  <script src="./app.js?v=4"></script>
 </body>
 </html>
